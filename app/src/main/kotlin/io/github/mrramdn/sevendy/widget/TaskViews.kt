@@ -135,7 +135,6 @@ class TaskViews(context: Context, agenda: Agenda, now: LocalDateTime, ticked: Se
     private fun RemoteViews.show(line: DayLine, shape: Int, hasDayColumn: Boolean, others: Int) {
         val event = line.event
         val text = line.taskText(now)
-        setImageViewResource(R.id.widget_task_ground, shape)
         showIf(R.id.widget_task_day, hasDayColumn)
         setTextViewText(R.id.widget_task_day_name, text.hour)
         setTextViewText(R.id.widget_task_date, text.end)
@@ -145,7 +144,7 @@ class TaskViews(context: Context, agenda: Agenda, now: LocalDateTime, ticked: Se
         val ink = listOf(
             R.id.widget_task_day_name, R.id.widget_task_date, R.id.widget_task_title, R.id.widget_task_details,
         )
-        paint(R.id.widget_task_ground, line, look, ink)
+        paint(R.id.widget_task_ground, shape, line, look, ink)
         opens(R.id.widget_task_open, line, if (others == 0) text.spoken else "${text.spoken}, ${counted(others)}")
 
         val isDone = event.state == State.DONE

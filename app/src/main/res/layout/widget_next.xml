@@ -7,8 +7,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/widget_ground"
-    android:padding="8dp"
-    tools:ignore="UseAppTint">
+    android:padding="8dp">
 
     <LinearLayout
         android:id="@+id/widget_next_blocks"
@@ -28,8 +27,7 @@
                 android:layout_height="match_parent"
                 android:importantForAccessibility="no"
                 android:scaleType="fitXY"
-                android:src="@drawable/widget_block_top"
-                android:tint="@color/widget_preview_ground_1" />
+                android:src="@drawable/widget_example_top" />
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -74,8 +72,7 @@
                 android:layout_alignBottom="@id/widget_second_text"
                 android:importantForAccessibility="no"
                 android:scaleType="fitXY"
-                android:src="@drawable/widget_block_bottom"
-                android:tint="@color/widget_preview_ground_3" />
+                android:src="@drawable/widget_example_bottom" />
 
             <LinearLayout
                 android:id="@+id/widget_second_text"

@@ -7,7 +7,7 @@ plugins {
 
 // Raise this with every update, and say in CHANGELOG.md what is different. A phone refuses an APK with a lower number
 // than the one it has.
-val version = "1.1.0"
+val version = "1.1.1"
 
 val serverProperty = providers.gradleProperty("sevendy.server")
 if (!serverProperty.isPresent) {
@@ -22,7 +22,7 @@ if (serverUrl.startsWith("http://")) logger.warn("sevendy.server is plain http: 
 // The file with the key of Sevendy. A phone takes an update only when it is signed with the same key as the app it has.
 val keystore: String? = System.getenv("SEVENDY_KEYSTORE")
 
-// The APK is called sevendy-1.1.0-release.apk then.
+// The APK is called sevendy-<version>-release.apk then.
 base.archivesName = "sevendy-$version"
 
 android {

@@ -896,7 +896,7 @@ when the phone hung up in the meantime. After a timeout there is only the first 
     claude id=3F9A2C status=401 type=authentication_error code=
 
 The message, the `install_id` and the address of the sender are never in it. The text of an error from Claude is left
-out as well, because it can repeat a part of the message. The app calls itself "Sevendy/1.1.0", with its version, and
+out as well, because it can repeat a part of the message. The app calls itself "Sevendy/1.1.1", with its version, and
 does not send the model of the phone, which Android would put there. The privacy policy in the app says what is sent,
 stored and logged, so change it together with any of this.
 
@@ -1154,6 +1154,8 @@ service for addresses of the phone, so there is no key for a map in the app and 
 - They are drawn again after each write, at every alarm, when something in them is over, at midnight, every half hour,
   and when the size, the theme or the size of the text changes. The home screen draws them, so they use the letters of
   the phone and not those of Sevendy. One that does not say how large a widget is, or says zero, gets the usual size.
+- The shape of a block is sent along with its colour, and the layouts have no tint. On the home screen of HyperOS, all
+  shapes from a layout get the colour that is set last, and a tint in the layout wins over the colour that is sent.
 
 The page "Widget" is in the menu. "Beranda" offers it with one row as well, as long as there is no widget and the page
 was never opened. It shows the three widgets with what the user has, drawn by the widgets themselves, so that a picture
@@ -1349,8 +1351,11 @@ after a change.
 Some things only a phone can show. On 26 December 2026 version 1.1.0 was tried on a Xiaomi with Android 17 and HyperOS
 4: copying a text and sharing a picture from WhatsApp, a reminder while HyperOS had frozen the app, the start time, an
 update over an older version, a form after Android had ended the app, and the four kinds of failure of the server.
-Still open are the widget on a real home screen, the location and its questions, the backup through the file picker, a
-restart, TalkBack, and phones of other makers.
+Later that day the release was tried with the server at its public address: messages and a timetable, a backup through
+the file picker that came back after everything had been deleted, "Tandai selesai" on a notification, a reminder with
+the screen off, and the three widgets on the home screen. There the blocks of "Berikutnya" and "Jadwal" had the wrong
+colours, which version 1.1.1 puts right (6.8). Still open are the location and its questions, a restart, TalkBack, and
+phones of other makers.
 
 The tests use answers that somebody wrote, so they say nothing about how well Claude reads. That was tried by hand on
 the same day, with a real key: 83 made-up messages, 14 timetables and 6 pictures. Messages from a real group are still

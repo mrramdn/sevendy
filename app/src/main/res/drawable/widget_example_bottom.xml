@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- As widget_block_bottom, in the colour that the last block has in the list of widgets. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners
+        android:bottomLeftRadius="@dimen/widget_inner_corner"
+        android:bottomRightRadius="@dimen/widget_inner_corner"
+        android:topLeftRadius="@dimen/block_inner_corner"
+        android:topRightRadius="@dimen/block_inner_corner" />
+    <solid android:color="@color/widget_preview_ground_3" />
+</shape>

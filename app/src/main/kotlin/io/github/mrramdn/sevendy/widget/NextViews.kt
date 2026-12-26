@@ -125,14 +125,13 @@ class NextViews(context: Context, agenda: Agenda, now: LocalDateTime) : WidgetVi
     private fun RemoteViews.showFirst(plan: Plan, line: DayLine) {
         // Together they are one group, and only the outside of that is round.
         val shape = if (plan.second == null) R.drawable.widget_block else R.drawable.widget_block_top
-        setImageViewResource(R.id.widget_first_ground, shape)
         plan.title.showIn(this, R.id.widget_first_title)
         plan.moment?.showIn(this, R.id.widget_first_moment)
         showIf(R.id.widget_first_moment, !plan.moment?.text.isNullOrEmpty())
         plan.place?.showIn(this, R.id.widget_first_place)
         showIf(R.id.widget_first_place, !plan.place?.text.isNullOrEmpty())
         val ink = listOf(R.id.widget_first_moment, R.id.widget_first_title, R.id.widget_first_place)
-        paint(R.id.widget_first_ground, line, look(line), ink)
+        paint(R.id.widget_first_ground, shape, line, look(line), ink)
         opens(R.id.widget_first, line)
     }
 
@@ -141,7 +140,7 @@ class NextViews(context: Context, agenda: Agenda, now: LocalDateTime) : WidgetVi
         second.details.showIn(this, R.id.widget_second_details)
         showIf(R.id.widget_second_details, second.details.text.isNotEmpty())
         val ink = listOf(R.id.widget_second_title, R.id.widget_second_details)
-        paint(R.id.widget_second_ground, line, look(line), ink)
+        paint(R.id.widget_second_ground, R.drawable.widget_block_bottom, line, look(line), ink)
         opens(R.id.widget_second, line)
     }
 

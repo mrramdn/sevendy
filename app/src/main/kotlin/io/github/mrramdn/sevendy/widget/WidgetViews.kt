@@ -5,6 +5,7 @@ import android.content.res.Configuration
 import android.os.Build
 import android.view.View
 import android.widget.RemoteViews
+import androidx.annotation.DrawableRes
 import androidx.annotation.IdRes
 import io.github.mrramdn.sevendy.core.Agenda
 import io.github.mrramdn.sevendy.core.DayLine
@@ -33,8 +34,14 @@ abstract class WidgetViews(
 
     abstract fun of(size: WidgetSize): RemoteViews
 
-    /** Paints the block [ground] of an entry, and everything of [ink] that is written on it. */
-    protected fun RemoteViews.paint(@IdRes ground: Int, line: DayLine, look: Look, @IdRes ink: List<Int>) {
+    /**
+     * Puts [shape] in the block [ground] of an entry and paints it, with everything of [ink] that is written on it. The
+     * shape has to be sent along: on the home screen of HyperOS, all shapes from a layout get the colour set last.
+     */
+    protected fun RemoteViews.paint(
+        @IdRes ground: Int, @DrawableRes shape: Int, line: DayLine, look: Look, @IdRes ink: List<Int>,
+    ) {
+        setImageViewResource(ground, shape)
         val color = agenda.timetable.colorOf(line.event)
         val byDay = light.coat(look, color)
         val byNight = dark.coat(look, color)

@@ -42,7 +42,7 @@
             android:layout_height="match_parent"
             android:importantForAccessibility="no"
             android:scaleType="fitXY"
-            android:src="@drawable/widget_block" />
+            tools:src="@drawable/widget_block" />
 
         <LinearLayout
             android:id="@+id/widget_text"

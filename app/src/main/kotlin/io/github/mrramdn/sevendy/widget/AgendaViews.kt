@@ -91,7 +91,7 @@ class AgendaViews(context: Context, agenda: Agenda, now: LocalDateTime) : Widget
         }
 
         val ink = listOf(R.id.widget_hour, R.id.widget_end, R.id.widget_title, R.id.widget_details)
-        paint(R.id.widget_block, line, agenda.timetable.lookOf(line, now), ink)
+        paint(R.id.widget_block, R.drawable.widget_block, line, agenda.timetable.lookOf(line, now), ink)
         opens(R.id.widget_row, line)
     }
 

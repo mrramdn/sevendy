@@ -3,6 +3,11 @@
 Yang terbaru di atas. Nomornya sama dengan `version` di `app/build.gradle.kts` dan dengan yang tertulis di aplikasi:
 Pengaturan, lalu Versi.
 
+## 1.1.1 (26 Desember 2026)
+
+- Di layar utama Xiaomi, blok di widget Berikutnya dan Jadwal sekarang memakai warna mata kuliahnya masing-masing.
+  Sebelumnya warnanya salah.
+
 ## 1.1.0 (26 Desember 2026)
 
 - Beranda: kelas yang sedang berjalan atau berikutnya, yang perlu diingat seminggu ke depan, dan daftar mata kuliah.
