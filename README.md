@@ -31,6 +31,12 @@ Projek mata kuliah Mobile Programming, BINUS University.
 - Tiga widget untuk layar utama: Berikutnya, Jadwal, dan Tugas.
 - Semua isinya bisa disimpan ke satu file cadangan.
 
+## Pasang di ponsel
+
+Unduh APK-nya di [halaman rilis](https://github.com/mrramdn/sevendy/releases/latest), lalu buka di ponsel dengan Android
+8.0 atau lebih baru. APK ini tidak lewat Play Store, jadi Android meminta izin dulu untuk memasang aplikasi dari browser
+atau pengelola file yang membukanya. Versi baru dipasang menimpa versi lama, dan jadwal yang sudah tersimpan tetap ada.
+
 ## Isi repositori
 
 | Folder | Isi |

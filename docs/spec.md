@@ -896,7 +896,7 @@ when the phone hung up in the meantime. After a timeout there is only the first 
     claude id=3F9A2C status=401 type=authentication_error code=
 
 The message, the `install_id` and the address of the sender are never in it. The text of an error from Claude is left
-out as well, because it can repeat a part of the message. The app calls itself "Sevendy/1.1.1", with its version, and
+out as well, because it can repeat a part of the message. The app calls itself "Sevendy/1.1.2", with its version, and
 does not send the model of the phone, which Android would put there. The privacy policy in the app says what is sent,
 stored and logged, so change it together with any of this.
 
@@ -1112,7 +1112,7 @@ permission to notify, one kind of notification that is off, or no exact alarms o
 - "Baca pesan dengan Claude" gives or takes back the consent for reading. Without it nothing is sent.
 - "Simpan cadangan" and "Pulihkan dari cadangan" are in 4.4. "Hapus semua data" deletes the schedule, the choices, the
   consent and the random number. Its question also offers "Simpan cadangan dulu", because it cannot be undone.
-- "Kebijakan privasi", "Lisensi" and the version.
+- "Kebijakan privasi", which ends with the address of the team, "Lisensi" and the version.
 
 ### 6.7 The campus
 

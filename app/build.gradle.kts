@@ -7,7 +7,7 @@ plugins {
 
 // Raise this with every update, and say in CHANGELOG.md what is different. A phone refuses an APK with a lower number
 // than the one it has.
-val version = "1.1.1"
+val version = "1.1.2"
 
 val serverProperty = providers.gradleProperty("sevendy.server")
 if (!serverProperty.isPresent) {

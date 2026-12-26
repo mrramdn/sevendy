@@ -3,6 +3,10 @@
 Yang terbaru di atas. Nomornya sama dengan `version` di `app/build.gradle.kts` dan dengan yang tertulis di aplikasi:
 Pengaturan, lalu Versi.
 
+## 1.1.2 (26 Desember 2026)
+
+- Kebijakan privasi punya alamat email yang bisa diketuk untuk menghubungi tim.
+
 ## 1.1.1 (26 Desember 2026)
 
 - Di layar utama Xiaomi, blok di widget Berikutnya dan Jadwal sekarang memakai warna mata kuliahnya masing-masing.

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/privacy_screen"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -108,6 +109,12 @@
             <TextView
                 style="@style/Widget.Settings.Paragraph"
                 android:text="@string/privacy_contact" />
+
+            <io.github.mrramdn.sevendy.ui.OptionRow
+                android:id="@+id/privacy_mail"
+                style="@style/Widget.Settings.Row"
+                android:text="@string/privacy_contact_address"
+                app:end="arrow" />
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>
 </LinearLayout>

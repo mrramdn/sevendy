@@ -69,7 +69,7 @@
     <string name="settings_version">Versi</string>
 
     <!-- "Kebijakan privasi". It only says what the app and the server do: change it together with them. -->
-    <string name="privacy_intro">Sevendy adalah tugas kuliah enam mahasiswa. Aplikasinya tidak punya akun, iklan, atau pelacak.</string>
+    <string name="privacy_intro">Sevendy adalah tugas kuliah tujuh mahasiswa. Aplikasinya tidak punya akun, iklan, atau pelacak.</string>
     <string name="privacy_phone_title">Yang tetap di ponselmu</string>
     <string name="privacy_phone">Jadwal, pesan asal tiap jadwal, catatan, pengaturan, dan letak kampusmu disimpan di ponsel ini saja. Sevendy tidak ikut dalam cadangan otomatis Android.</string>
     <string name="privacy_copied">Yang kamu salin baru dilihat Sevendy sesudah kamu mengetuk “Tempel pesan” atau “Tempel teks”.</string>
@@ -90,7 +90,8 @@
     <string name="privacy_delete_title">Menghapus semuanya</string>
     <string name="privacy_delete">Ketuk “Hapus semua data” di Pengaturan. Jadwal, pesan, catatan, pengaturan, letak kampus, izin membaca, dan nomor acak tadi dihapus dari ponsel ini. File cadangan yang kamu buat harus kamu hapus sendiri.</string>
     <string name="privacy_contact_title">Pertanyaan</string>
-    <string name="privacy_contact">Hubungi tim Sevendy di [kontak tim].</string>
+    <string name="privacy_contact">Kirim email ke Rifki Ramdani dari tim Sevendy. Kalau soal pesan yang gagal dibaca, sertakan kodenya.</string>
+    <string name="privacy_contact_address" translatable="false">work@mrramdn.com</string>
 
     <!-- "Lisensi". The names and the lines about copyright are not translated. -->
     <string name="licences_intro">Sevendy memakai karya berikut. Ketuk salah satu untuk membuka halamannya.</string>

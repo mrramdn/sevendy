@@ -1,5 +1,6 @@
 package io.github.mrramdn.sevendy.settings
 
+import android.content.Intent
 import android.view.View
 import android.widget.TextView
 import io.github.mrramdn.sevendy.NO_APP
@@ -17,6 +18,7 @@ import org.robolectric.RuntimeEnvironment
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
+import java.io.File
 
 @RunWith(RobolectricTestRunner::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
@@ -33,7 +35,7 @@ class AboutScreensTest {
 
     /** Longer than a phone, to see all of it in one picture. */
     @Test
-    @Config(qualifiers = "w390dp-h2300dp-xhdpi")
+    @Config(qualifiers = "w390dp-h2480dp-xhdpi")
     fun `the whole privacy policy`() = Pictures.save(privacy(), "privacy-light")
 
     @Test
@@ -44,6 +46,32 @@ class AboutScreensTest {
     fun `the privacy policy with large text`() {
         RuntimeEnvironment.setFontScale(2f)
         Pictures.save(privacy(), "privacy-large")
+    }
+
+    @Test
+    fun `a tap on the address starts a mail to the team`() {
+        val screen = privacy()
+        screen.findViewById<View>(R.id.privacy_mail).performClick()
+        val mail = shadowOf(screen).nextStartedActivity
+        assertEquals(Intent.ACTION_SENDTO, mail.action)
+        assertEquals("mailto", mail.data?.scheme)
+        assertEquals(screen.getString(R.string.privacy_contact_address), mail.data?.schemeSpecificPart)
+    }
+
+    @Test
+    fun `without a mail app it says so`() {
+        val screen = privacy()
+        shadowOf(screen.application).checkActivities(true)
+        screen.findViewById<View>(R.id.privacy_mail).performClick()
+        waitForLine(screen.window.decorView, NO_APP)
+    }
+
+    /** What stands in square brackets is still to be filled in, and must not reach anybody's phone. */
+    @Test
+    fun `nothing in the texts is still to be filled in`() {
+        val left = File("src/main/res/values").listFiles { file -> file.name.startsWith("strings") }.orEmpty()
+            .flatMap { file -> Regex(">([^<]*\\[[^<]*)<").findAll(file.readText()).map { it.groupValues[1] } }
+        assertEquals(emptyList<String>(), left)
     }
 
     @Test
