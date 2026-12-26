@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- To the left of the deadlines, above the hours of a week. There is only room for a short word. -->
+    <string name="week_deadlines">Batas</string>
+
+    <!-- What a screen reader says about a day of the month. -->
+    <!-- The same word for one class and for more of them. -->
+    <string name="month_classes" tools:ignore="PluralsCandidate">%1$d kelas</string>
+    <string name="month_done">%1$s sudah selesai</string>
+    <string name="month_overdue">%1$s sudah lewat batas</string>
+</resources>

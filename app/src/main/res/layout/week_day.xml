@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <!-- A screen reader hears the whole date from the column. -->
+    <TextView
+        android:id="@+id/week_day_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:importantForAccessibility="no"
+        android:textAppearance="@style/Text.Sevendy.Small.Quiet"
+        tools:text="Sen" />
+
+    <!-- In sp, because the circle grows with the number in it. -->
+    <TextView
+        android:id="@+id/week_day_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:gravity="center"
+        android:importantForAccessibility="no"
+        android:minWidth="30sp"
+        android:minHeight="30sp"
+        android:textAppearance="@style/Text.Sevendy.WeekNumber"
+        tools:text="4" />
+</LinearLayout>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:parentTag="android.widget.LinearLayout">
+
+    <TextView
+        android:id="@+id/note_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:textAppearance="@style/Text.Sevendy.Name"
+        tools:text="Bab 4: uji hipotesis" />
+
+    <TextView
+        android:id="@+id/note_rest"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:textAppearance="@style/Text.Sevendy"
+        tools:text="H0 ditolak kalau p &lt; 0,05." />
+
+    <TextView
+        android:id="@+id/note_about"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textAppearance="@style/Text.Sevendy.Small"
+        tools:text="Statistika, Senin 1 Februari" />
+</merge>

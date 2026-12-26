@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:parentTag="android.widget.LinearLayout">
+
+    <!-- For a screen reader the three are one day: DayLabel says it in full. -->
+
+    <TextView
+        android:id="@+id/day_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:importantForAccessibility="no"
+        android:textAppearance="@style/Text.Sevendy.Small.Quiet"
+        tools:text="Sen" />
+
+    <TextView
+        android:id="@+id/day_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:importantForAccessibility="no"
+        android:gravity="center"
+        android:minWidth="36sp"
+        android:minHeight="36sp"
+        android:textAppearance="@style/Text.Sevendy.Day"
+        tools:text="4" />
+
+    <!-- Reaches into the empty edge of the number above it, so that the label is not higher than a block. -->
+    <TextView
+        android:id="@+id/day_month"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:importantForAccessibility="no"
+        android:layout_marginTop="-10dp"
+        android:textAppearance="@style/Text.Sevendy.Small.Quiet"
+        tools:text="Feb" />
+</merge>

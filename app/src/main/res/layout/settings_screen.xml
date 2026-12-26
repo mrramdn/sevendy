@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/settings_screen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <io.github.mrramdn.sevendy.ui.TopBar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/settings" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="24dp">
+
+            <TextView
+                style="@style/Widget.Settings.Heading"
+                android:text="@string/settings_reminders" />
+
+            <!-- Only while something stands in the way of reminders. -->
+            <LinearLayout
+                android:id="@+id/settings_trouble"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/side"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="@dimen/side"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/tray"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/settings_trouble_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/Text.Sevendy.Name" />
+
+                <TextView
+                    android:id="@+id/settings_trouble_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textAppearance="@style/Text.Sevendy" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/settings_trouble_button"
+                    style="@style/Widget.Sevendy.Button"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/Widget.Settings.Group">
+
+                <io.github.mrramdn.sevendy.ui.OptionRow
+                    android:id="@+id/settings_classes"
+                    style="@style/Widget.Settings.Row"
+                    android:text="@string/settings_classes"
+                    app:end="toggle"
+                    app:note="@string/settings_classes_note" />
+
+                <io.github.mrramdn.sevendy.ui.OptionRow
+                    android:id="@+id/settings_changes"
+                    style="@style/Widget.Settings.Row"
+                    android:text="@string/settings_changes"
+                    app:end="nothing"
+                    app:note="@string/settings_changes_note" />
+
+                <io.github.mrramdn.sevendy.ui.OptionRow
+                    android:id="@+id/settings_distance"
+                    style="@style/Widget.Settings.Row"
+                    android:text="@string/settings_distance"
+                    app:end="toggle"
+                    app:note="@string/settings_distance_note" />
+
+                <io.github.mrramdn.sevendy.ui.OptionRow
+                    android:id="@+id/settings_test"
+                    style="@style/Widget.Settings.Row"
+                    android:text="@string/settings_test"
+                    app:end="arrow" />
+
+                <!-- Only on phones of some makers. -->
+                <io.github.mrramdn.sevendy.ui.OptionRow
+                    android:id="@+id/settings_autostart"
+                    style="@style/Widget.Settings.Row"
+                    android:text="@string/settings_autostart"
+                    android:visibility="gone"
+                    app:end="arrow"
+                    app:note="@string/settings_autostart_note" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/Widget.Settings.Heading"
+                android:text="@string/settings_data" />
+
+            <LinearLayout style="@style/Widget.Settings.Group">
+
+                <io.github.mrramdn.sevendy.ui.OptionRow
+                    android:id="@+id/settings_reading"
+                    style="@style/Widget.Settings.Row"
+                    android:text="@string/settings_reading"
+                    app:end="toggle"
+                    app:note="@string/settings_reading_off" />
+
+                <io.github.mrramdn.sevendy.ui.OptionRow
+                    android:id="@+id/settings_backup"
+                    style="@style/Widget.Settings.Row"
+                    android:text="@string/settings_backup"
+                    app:end="arrow"
+                    app:note="@string/settings_backup_note" />
+
+                <io.github.mrramdn.sevendy.ui.OptionRow
+                    android:id="@+id/settings_restore"
+                    style="@style/Widget.Settings.Row"
+                    android:text="@string/settings_restore"
+                    app:end="arrow"
+                    app:note="@string/settings_restore_note" />
+
+                <io.github.mrramdn.sevendy.ui.OptionRow
+                    android:id="@+id/settings_forget"
+                    style="@style/Widget.Settings.Row"
+                    android:text="@string/settings_forget"
+                    app:end="nothing"
+                    app:note="@string/settings_forget_note" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/Widget.Settings.Heading"
+                android:text="@string/settings_about" />
+
+            <LinearLayout style="@style/Widget.Settings.Group">
+
+                <io.github.mrramdn.sevendy.ui.OptionRow
+                    android:id="@+id/settings_privacy"
+                    style="@style/Widget.Settings.Row"
+                    android:text="@string/settings_privacy"
+                    app:end="arrow" />
+
+                <io.github.mrramdn.sevendy.ui.OptionRow
+                    android:id="@+id/settings_licences"
+                    style="@style/Widget.Settings.Row"
+                    android:text="@string/settings_licences"
+                    app:end="arrow" />
+
+                <io.github.mrramdn.sevendy.ui.OptionRow
+                    android:id="@+id/settings_version"
+                    style="@style/Widget.Settings.Row"
+                    android:text="@string/settings_version"
+                    app:end="nothing" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- What the screen says about a tap appears above this. -->
+    <View
+        android:id="@+id/settings_bottom"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:visibility="invisible" />
+</LinearLayout>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/sheet_result"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingBottom="12dp"
+    android:visibility="gone"
+    tools:visibility="visible">
+
+    <LinearLayout
+        android:id="@+id/sheet_sent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/side"
+        android:paddingEnd="@dimen/side"
+        android:paddingBottom="18dp">
+
+        <TextView
+            android:id="@+id/sheet_sent_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityHeading="true"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:paddingBottom="8dp"
+            android:text="@string/sheet_sent"
+            android:textAppearance="@style/Text.Sevendy.Strong" />
+
+        <io.github.mrramdn.sevendy.ui.ChoiceGroup
+            android:id="@+id/sheet_sent_days"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/sheet_which_term"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/side"
+        android:paddingEnd="@dimen/side"
+        android:paddingBottom="18dp">
+
+        <TextView
+            android:id="@+id/sheet_which_term_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityHeading="true"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:paddingBottom="2dp"
+            android:text="@string/sheet_which_term"
+            android:textAppearance="@style/Text.Sevendy.Strong" />
+
+        <TextView
+            android:id="@+id/sheet_old_classes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityLiveRegion="polite"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:paddingBottom="10dp"
+            android:textAppearance="@style/Text.Sevendy"
+            tools:text="Kelas yang sekarang berjalan sampai 25 April 2027." />
+
+        <io.github.mrramdn.sevendy.ui.ChoiceGroup
+            android:id="@+id/sheet_terms"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <io.github.mrramdn.sevendy.sheet.BlockList
+        android:id="@+id/sheet_blocks"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/sheet_hint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/text_side"
+        android:paddingTop="2dp"
+        android:paddingEnd="@dimen/text_side"
+        android:text="@string/sheet_tap_to_change"
+        android:textAppearance="@style/Text.Sevendy.Quiet" />
+</LinearLayout>

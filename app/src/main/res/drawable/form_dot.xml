@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A colour to choose. The app gives form_dot_color and form_dot_check their colours. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:width="40dp"
+        android:height="40dp"
+        android:gravity="center">
+        <selector>
+            <item android:state_checked="true">
+                <shape android:shape="oval">
+                    <stroke
+                        android:width="2dp"
+                        android:color="@color/text" />
+                </shape>
+            </item>
+            <item android:state_focused="true">
+                <shape android:shape="oval">
+                    <stroke
+                        android:width="2dp"
+                        android:color="@color/quiet" />
+                </shape>
+            </item>
+        </selector>
+    </item>
+    <item
+        android:id="@+id/form_dot_color"
+        android:width="32dp"
+        android:height="32dp"
+        android:gravity="center">
+        <shape android:shape="oval">
+            <solid android:color="@color/quiet" />
+        </shape>
+    </item>
+    <item
+        android:id="@+id/form_dot_check"
+        android:width="20dp"
+        android:height="20dp"
+        android:gravity="center">
+        <selector>
+            <item
+                android:drawable="@drawable/ic_check"
+                android:state_checked="true" />
+        </selector>
+    </item>
+</layer-list>

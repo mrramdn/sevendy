@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:parentTag="android.widget.LinearLayout">
+
+    <ImageButton
+        android:id="@+id/top_back"
+        style="@style/Widget.Sevendy.Icon"
+        android:contentDescription="@string/back"
+        android:src="@drawable/ic_back" />
+
+    <!-- The text becomes smaller when it does not fit, so it is never cut off. -->
+    <TextView
+        android:id="@+id/top_title"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="4dp"
+        android:layout_weight="1"
+        android:accessibilityHeading="true"
+        android:gravity="center_vertical"
+        android:maxLines="1"
+        android:textAppearance="@style/Text.Sevendy.Title.Main"
+        app:autoSizeMaxTextSize="26sp"
+        app:autoSizeMinTextSize="16sp"
+        app:autoSizeTextType="uniform"
+        tools:text="Pengaturan" />
+</merge>

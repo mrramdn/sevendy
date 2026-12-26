@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Above a group of rows, and above a part of a longer text. -->
+    <style name="Widget.Settings.Heading" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:accessibilityHeading" tools:targetApi="28">true</item>
+        <item name="android:paddingStart">@dimen/text_side</item>
+        <item name="android:paddingTop">24dp</item>
+        <item name="android:paddingEnd">@dimen/text_side</item>
+        <item name="android:paddingBottom">4dp</item>
+        <item name="android:textAppearance">@style/Text.Sevendy.Strong</item>
+    </style>
+
+    <!-- The rows of one group, with a line between them. -->
+    <style name="Widget.Settings.Group" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:divider">@drawable/line</item>
+        <item name="android:dividerPadding">@dimen/text_side</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:showDividers">middle</item>
+    </style>
+
+    <style name="Widget.Settings.Row" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="Widget.Settings.Paragraph" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingStart">@dimen/text_side</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingEnd">@dimen/text_side</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:textAppearance">@style/Text.Sevendy.Message</item>
+    </style>
+
+    <!-- A question before something that cannot simply be taken back. -->
+    <style name="ThemeOverlay.Settings.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <!-- A title that needs two lines gets the size of this one. All questions are equally large. -->
+        <item name="android:textAppearanceMedium">@style/Text.Sevendy.Title</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.Settings.Button</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.Settings.Button</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.Settings.Button</item>
+    </style>
+
+    <style name="ThemeOverlay.Settings.Dialog.Danger">
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.Settings.Button.Danger</item>
+    </style>
+
+    <!-- Three of them stand below each other on the right, also one that needs two lines. -->
+    <style name="Widget.Settings.Button" parent="Widget.Sevendy.Button.Text">
+        <item name="android:gravity">end|center_vertical</item>
+    </style>
+
+    <style name="Widget.Settings.Button.Danger">
+        <item name="android:textColor">@color/danger</item>
+    </style>
+</resources>

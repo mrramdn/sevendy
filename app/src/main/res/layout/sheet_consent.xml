@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/sheet_consent"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingBottom="8dp"
+    android:visibility="gone"
+    tools:visibility="visible">
+
+    <TextView
+        android:id="@+id/sheet_consent_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/text_side"
+        android:paddingEnd="@dimen/text_side"
+        android:textAppearance="@style/Text.Sevendy.SheetNote"
+        tools:text="@string/sheet_consent_text" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/sheet_privacy"
+        style="@style/Widget.Sevendy.Button.Text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="6dp"
+        android:text="@string/sheet_privacy" />
+</LinearLayout>

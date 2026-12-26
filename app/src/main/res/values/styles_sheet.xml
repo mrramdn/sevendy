@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Between the day a class leaves and the day it goes to. They belong together. -->
+    <dimen name="sheet_moved_gap">6dp</dimen>
+    <dimen name="sheet_picture_height">160dp</dimen>
+
+    <!-- The picture that was read, inside the tray of the message. -->
+    <style name="Shape.Sevendy.SheetPicture" parent="">
+        <item name="cornerSize">10dp</item>
+    </style>
+
+    <!-- Running text on the sheet, with a little more room between the lines than in a list. -->
+    <style name="Text.Sevendy.SheetNote">
+        <item name="lineHeight">22sp</item>
+    </style>
+
+    <!-- The entries to choose from are what matters in it, so they are not grey. -->
+    <style name="ThemeOverlay.Sevendy.EntryPicker" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="materialAlertDialogBodyTextStyle">@style/Text.Sevendy.EntryPicker</item>
+    </style>
+
+    <style name="Text.Sevendy.EntryPicker" parent="">
+        <item name="android:textAppearance">@style/Text.Sevendy</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+    </style>
+
+    <style name="Widget.Sevendy.SheetProgress" parent="Widget.Material3.LinearProgressIndicator">
+        <item name="indicatorColor">@color/text</item>
+        <item name="trackColor">@color/tray</item>
+        <item name="trackCornerRadius">2dp</item>
+        <item name="trackThickness">4dp</item>
+        <item name="indicatorTrackGapSize">0dp</item>
+        <item name="trackStopIndicatorSize">0dp</item>
+    </style>
+</resources>

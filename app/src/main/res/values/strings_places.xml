@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The four places at the bottom of the main screen, and what stands there. -->
+<resources>
+    <string name="place_home">Beranda</string>
+    <string name="place_agenda">Jadwal</string>
+    <string name="place_tasks">Tugas</string>
+    <string name="place_notes">Catatan</string>
+    <!-- What a screen reader calls one of them. -->
+    <string name="tab">Tab</string>
+
+    <!-- In the menu. The screen itself is called "Jadwal kuliah". -->
+    <string name="set_timetable">Atur jadwal kuliah</string>
+
+    <string name="add_entry">Tambah jadwal</string>
+    <string name="add_task">Tambah tugas</string>
+    <string name="write_note">Tulis catatan</string>
+    <string name="open_note">Buka catatan</string>
+
+    <!-- Beranda -->
+    <string name="to_remember">Perlu diingat</string>
+    <string name="over_today">Sudah lewat hari ini</string>
+    <string name="courses">Mata kuliah</string>
+    <string name="courses_note">Satu kotak, satu kelas. Yang sudah lewat dihitung masuk. Kalau kamu tidak masuk, ketuk mata kuliahnya.</string>
+    <string name="bring_timetable">Masukkan jadwal kuliah</string>
+    <string name="bring_timetable_note">Supaya kelas dan kehadiranmu ikut muncul</string>
+
+    <!-- Tugas -->
+    <string name="overdue">Lewat batas</string>
+    <string name="done">Selesai</string>
+    <string name="no_tasks">Belum ada tugas.</string>
+    <string name="all_tasks_done">Semua tugas sudah selesai.</string>
+
+    <!-- Catatan -->
+    <string name="no_notes">Belum ada catatan.</string>
+    <!-- For a note that belongs to no course. -->
+    <string name="no_course">Umum</string>
+    <string name="note_deleted">Catatan dihapus</string>
+</resources>

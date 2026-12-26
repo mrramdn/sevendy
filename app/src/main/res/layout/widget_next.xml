@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Berikutnya": two blocks. The words and the colours are those of the list of widgets, and NextViews puts others in
+     their place. By this id Android lets the widget grow into the app when it is opened. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_ground"
+    android:padding="8dp"
+    tools:ignore="UseAppTint">
+
+    <LinearLayout
+        android:id="@+id/widget_next_blocks"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:id="@+id/widget_first"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <ImageView
+                android:id="@+id/widget_first_ground"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:importantForAccessibility="no"
+                android:scaleType="fitXY"
+                android:src="@drawable/widget_block_top"
+                android:tint="@color/widget_preview_ground_1" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:orientation="vertical"
+                android:paddingStart="@dimen/widget_side"
+                android:paddingEnd="@dimen/widget_side">
+
+                <TextView
+                    android:id="@+id/widget_first_moment"
+                    style="@style/Text.Widget.Wrapped"
+                    android:text="@string/widget_preview_moment_1"
+                    android:textColor="@color/widget_preview_ink_1" />
+
+                <TextView
+                    android:id="@+id/widget_first_title"
+                    style="@style/Text.Widget.Large"
+                    android:text="@string/widget_preview_title_1"
+                    android:textColor="@color/widget_preview_ink_1" />
+
+                <TextView
+                    android:id="@+id/widget_first_place"
+                    style="@style/Text.Widget.Wrapped"
+                    android:text="@string/widget_preview_details_1"
+                    android:textColor="@color/widget_preview_ink_1" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- As high as its text. A FrameLayout would leave the picture behind the text without a height. -->
+        <RelativeLayout
+            android:id="@+id/widget_second"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/block_gap">
+
+            <ImageView
+                android:id="@+id/widget_second_ground"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@id/widget_second_text"
+                android:layout_alignBottom="@id/widget_second_text"
+                android:importantForAccessibility="no"
+                android:scaleType="fitXY"
+                android:src="@drawable/widget_block_bottom"
+                android:tint="@color/widget_preview_ground_3" />
+
+            <LinearLayout
+                android:id="@+id/widget_second_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:minHeight="@dimen/touch"
+                android:orientation="vertical"
+                android:paddingStart="@dimen/widget_side"
+                android:paddingTop="@dimen/widget_above"
+                android:paddingEnd="@dimen/widget_side"
+                android:paddingBottom="@dimen/widget_above">
+
+                <TextView
+                    android:id="@+id/widget_second_title"
+                    style="@style/Text.Widget.Wrapped.Strong"
+                    android:text="@string/widget_preview_title_3"
+                    android:textColor="@color/widget_preview_ink_3" />
+
+                <TextView
+                    android:id="@+id/widget_second_details"
+                    style="@style/Text.Widget.Wrapped"
+                    android:text="@string/widget_preview_details_3"
+                    android:textColor="@color/widget_preview_ink_3" />
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/widget_next_nothing"
+        style="@style/Text.Widget.Strong"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:maxLines="3"
+        android:padding="8dp"
+        android:visibility="gone"
+        tools:text="@string/nothing_planned" />
+</FrameLayout>

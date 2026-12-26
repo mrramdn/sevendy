@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:parentTag="android.widget.LinearLayout">
+
+    <io.github.mrramdn.sevendy.ui.SideBySide
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:importantForAccessibility="noHideDescendants">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/first_moment"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/Text.Sevendy.Strong"
+                tools:text="Sekarang" />
+
+            <TextView
+                android:id="@+id/first_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/Text.Sevendy.Title.Main"
+                tools:text="Statistika" />
+
+            <TextView
+                android:id="@+id/first_details"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/Text.Sevendy.Large"
+                tools:text="Ruang 305, sampai 11.00" />
+
+            <TextView
+                android:id="@+id/first_extra"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/Text.Sevendy.Strong"
+                tools:text="Tadinya Senin 15" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/first_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:divider="@drawable/gap_8"
+            android:gravity="end"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/first_number"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/Text.Sevendy.Number"
+                tools:text="28" />
+
+            <TextView
+                android:id="@+id/first_unit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/Text.Sevendy.Large"
+                tools:text="menit lagi" />
+        </LinearLayout>
+    </io.github.mrramdn.sevendy.ui.SideBySide>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/first_note"
+        style="@style/Widget.Sevendy.Button.Inside"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        tools:text="@string/write_note" />
+</merge>

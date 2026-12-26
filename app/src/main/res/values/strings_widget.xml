@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The widgets, in the list of the phone and on the page "Widget". -->
+    <string name="widget_next">Berikutnya</string>
+    <string name="widget_next_note">Kelas ini dan sesudahnya</string>
+    <string name="widget_next_description">Kelas atau acara yang sedang berjalan atau paling dekat, dan satu sesudahnya.</string>
+    <string name="widget_agenda">Jadwal</string>
+    <string name="widget_agenda_note">Beberapa hari ke depan</string>
+    <string name="widget_description">Kelas, ujian, tugas, dan acara yang paling dekat, dengan jam dan tempatnya.</string>
+    <string name="widget_tasks">Tugas</string>
+    <string name="widget_tasks_note">Bisa langsung dicentang</string>
+    <string name="widget_tasks_description">Tugas yang belum selesai. Bisa dicentang tanpa membuka aplikasinya.</string>
+
+    <!-- In them. -->
+    <string name="widget_empty">Buka Sevendy untuk mengisi jadwal</string>
+    <string name="widget_no_tasks">Tidak ada tugas</string>
+    <string name="widget_more">dan %1$d lagi</string>
+    <!-- Only spoken, on the check of a task that was ticked off just now. -->
+    <string name="widget_reopen">Batalkan selesai</string>
+
+    <!-- The page "Widget", and the row on "Beranda" that leads to it. -->
+    <string name="widget_page">Widget</string>
+    <string name="widget_offer">Lihat jadwal dari layar utama</string>
+    <string name="widget_offer_note">Pasang widget Sevendy</string>
+    <string name="widget_place">Pasang</string>
+    <string name="widget_place_named">Pasang widget %1$s</string>
+    <string name="widget_is_placed">Sudah di layar utama</string>
+    <!-- Below the picture of a widget that would be empty, because the user has nothing yet that it can show. -->
+    <string name="widget_is_example">Gambar ini contoh, punyamu masih kosong</string>
+    <string name="widget_by_hand">Tidak muncul? Tekan lama layar utama, pilih Widget, lalu Sevendy.</string>
+    <!-- Where the home screen does not let an app offer its widgets. -->
+    <string name="widget_only_by_hand">Untuk memasangnya, tekan lama layar utama, pilih Widget, lalu Sevendy.</string>
+    <string name="widget_xiaomi">Di ponsel Xiaomi, izinkan dulu “Pintasan layar utama” di bagian Izin lainnya, lalu ketuk Pasang lagi.</string>
+
+    <!-- The entries in the pictures of the list of the phone, and for whoever has nothing yet. -->
+    <string name="widget_preview_day_1">Sel</string>
+    <string name="widget_preview_number_1">5</string>
+    <string name="widget_preview_moment_1">Sel 5 Jan, 13.00</string>
+    <string name="widget_preview_start_1">13.00</string>
+    <string name="widget_preview_end_1">14.40</string>
+    <string name="widget_preview_title_1">Basis Data</string>
+    <string name="widget_preview_details_1">Ruang 401</string>
+    <string name="widget_preview_day_2">Rab</string>
+    <string name="widget_preview_number_2">6</string>
+    <string name="widget_preview_start_2">23.59</string>
+    <string name="widget_preview_deadline">batas</string>
+    <string name="widget_preview_title_2">Laporan praktikum</string>
+    <string name="widget_preview_details_2">Jaringan Komputer</string>
+    <string name="widget_preview_date_2">6 Jan</string>
+    <string name="widget_preview_limit_2">Batas 23.59, Jaringan Komputer</string>
+    <string name="widget_preview_title_3">Jaringan Komputer</string>
+    <string name="widget_preview_details_3">Rab 6 Jan, 07.20, Ruang 512</string>
+    <string name="widget_preview_room_3">Ruang 512</string>
+    <string name="widget_preview_day_4">Kam</string>
+    <string name="widget_preview_date_4">7 Jan</string>
+    <string name="widget_preview_title_4">Tugas 3 Statistika</string>
+    <string name="widget_preview_course_4">Statistika</string>
+    <string name="widget_preview_limit_4">Batas 23.59</string>
+</resources>

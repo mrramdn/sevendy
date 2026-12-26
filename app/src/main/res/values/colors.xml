@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The names say what a colour is for. values-night has the same names for the dark theme. -->
+    <color name="launcher_background">#C7B5FF</color>
+    <!-- Behind the sign on a notification. Android darkens a light colour there by day, so lilac is for the night. -->
+    <color name="notification">@color/main</color>
+    <color name="ground">#FFFFFF</color>
+    <color name="ground_clear">#00FFFFFF</color>
+    <color name="text">#17161A</color>
+    <color name="quiet">#5F5D66</color>
+    <color name="tray">#F3F2F5</color>
+    <color name="line">#E2E0E7</color>
+    <color name="main">#17161A</color>
+    <color name="on_main">#FFFFFF</color>
+    <color name="sheet">#FFFFFF</color>
+    <color name="now">#C62F27</color>
+    <color name="danger">#B3202A</color>
+    <color name="on_danger">#FFFFFF</color>
+
+    <!-- The eight colours of courses, and at the end the grey for what belongs to no course. -->
+    <!-- A block that is as every week. -->
+    <array name="course_tint">
+        <item>#D0E0FE</item>
+        <item>#FED7B7</item>
+        <item>#BEEEC9</item>
+        <item>#FFD1E4</item>
+        <item>#E5D8FE</item>
+        <item>#B1ECF3</item>
+        <item>#FFD4CF</item>
+        <item>#F2E398</item>
+        <item>#E9E8EC</item>
+    </array>
+
+    <!-- What is written on course_tint. -->
+    <array name="course_text">
+        <item>#132B5A</item>
+        <item>#452501</item>
+        <item>#013819</item>
+        <item>#4D1632</item>
+        <item>#352053</item>
+        <item>#02353A</item>
+        <item>#521615</item>
+        <item>#362E00</item>
+        <item>#2A292E</item>
+    </array>
+
+    <!-- A block that needs attention. -->
+    <array name="course_solid">
+        <item>#2358C2</item>
+        <item>#9D5900</item>
+        <item>#026D36</item>
+        <item>#A4246B</item>
+        <item>#6E3EAD</item>
+        <item>#046A73</item>
+        <item>#B02A2D</item>
+        <item>#695B03</item>
+        <item>#4A4852</item>
+    </array>
+
+    <!-- What is written on course_solid. -->
+    <array name="course_on_solid">
+        <item>#FFFFFF</item>
+        <item>#FFFFFF</item>
+        <item>#FFFFFF</item>
+        <item>#FFFFFF</item>
+        <item>#FFFFFF</item>
+        <item>#FFFFFF</item>
+        <item>#FFFFFF</item>
+        <item>#FFFFFF</item>
+        <item>#FFFFFF</item>
+    </array>
+</resources>

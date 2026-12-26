@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_screen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <io.github.mrramdn.sevendy.ui.TopBar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/widget_page" />
+
+    <!-- With an id, so that it is still scrolled to the same place after the phone was turned. -->
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/widget_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <!-- WidgetActivity makes it narrower on a screen that is very wide. -->
+        <LinearLayout
+            android:id="@+id/widget_page"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/side"
+            android:paddingTop="8dp"
+            android:paddingEnd="@dimen/side"
+            android:paddingBottom="24dp">
+
+            <!-- One widget_offer for each kind. -->
+            <LinearLayout
+                android:id="@+id/widget_offers"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <TextView
+                android:id="@+id/widget_by_hand"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="4dp"
+                android:paddingTop="16dp"
+                android:paddingEnd="4dp"
+                android:text="@string/widget_by_hand"
+                android:textAppearance="@style/Text.Sevendy.Quiet" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

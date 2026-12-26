@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="timetable_term">Masa kuliah</string>
+    <string name="timetable_over">Berakhir %1$s</string>
+    <string name="timetable_over_text">Semester ini sudah berakhir. Ambil jadwal baru dari foto atau teks, kelas yang lama tidak ikut.</string>
+    <string name="timetable_first_day">Hari pertama kuliah</string>
+    <string name="timetable_last_day">Hari terakhir kuliah</string>
+    <!-- What to do when it is over: the same term goes on, or the same classes come again in the next one. -->
+    <string name="timetable_over_title">Masa kuliah sudah berakhir</string>
+    <string name="timetable_longer">Kuliahnya masih lanjut</string>
+    <plurals name="timetable_again">
+        <item quantity="other">Semester baru, %1$s kelas yang sama</item>
+    </plurals>
+    <string name="timetable_breaks">Libur dan minggu ujian</string>
+    <string name="timetable_no_breaks">Belum diisi</string>
+    <string name="timetable_breaks_note">Kelas mingguan tidak muncul dan tidak diingatkan pada tanggal ini.</string>
+    <string name="timetable_empty">Belum ada kelas. Ambil dari foto atau teks jadwalmu, atau tambah satu per satu.</string>
+
+    <!-- In the block of a class that changes halfway the term: "Mulai 18 Januari sampai 7 Maret". -->
+    <string name="timetable_from">mulai %1$s</string>
+    <string name="timetable_until">sampai %1$s</string>
+
+    <string name="timetable_add">Tambah kelas</string>
+    <string name="timetable_sources">Foto atau teks</string>
+    <string name="timetable_picture">Pilih foto</string>
+    <string name="timetable_paste">Tempel teks</string>
+
+    <string name="timetable_delete_class">Hapus kelas</string>
+
+    <string name="timetable_add_break">Tambah</string>
+    <string name="timetable_delete">Hapus</string>
+    <!-- For a screen reader: "Hapus 1 sampai 13 Maret". -->
+    <string name="timetable_delete_named">Hapus %1$s</string>
+</resources>

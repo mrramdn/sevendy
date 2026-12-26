@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="26dp"
+    android:height="26dp"
+    android:viewportWidth="26"
+    android:viewportHeight="26">
+    <!-- The hook is cut out of the circle, so it has the colour of what lies behind it. -->
+    <path
+        android:fillColor="#FF000000"
+        android:fillType="evenOdd"
+        android:pathData="M13,0a13,13 0,1 1,0 26a13,13 0,1 1,0 -26
+            M18.9,8.3L11.3,16.7L7.6,13L6,14.6L11.4,20L20.6,9.8z" />
+</vector>

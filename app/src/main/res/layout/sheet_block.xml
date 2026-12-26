@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A block, and below it what it asks. While it waits for an answer the box around both of them has the dashed
+     line. -->
+<io.github.mrramdn.sevendy.ui.DayRowLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <io.github.mrramdn.sevendy.ui.DayLabel
+        android:id="@+id/row_day"
+        android:layout_width="@dimen/day_width"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="6dp" />
+
+    <LinearLayout
+        android:id="@+id/sheet_box"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <io.github.mrramdn.sevendy.ui.BlockView
+            android:id="@+id/row_block"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <LinearLayout
+            android:id="@+id/sheet_asks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <io.github.mrramdn.sevendy.ui.SideBySide
+            android:id="@+id/sheet_row_buttons"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <com.google.android.material.button.MaterialButton
+                style="@style/Widget.Sevendy.Button.Text"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                tools:text="@string/sheet_other_day" />
+
+            <com.google.android.material.button.MaterialButton
+                style="@style/Widget.Sevendy.Button.Text"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                tools:text="@string/sheet_unknown_hour" />
+        </io.github.mrramdn.sevendy.ui.SideBySide>
+    </LinearLayout>
+</io.github.mrramdn.sevendy.ui.DayRowLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- android:text is the title. -->
+    <declare-styleable name="TopBar">
+        <attr name="android:text" />
+    </declare-styleable>
+
+    <!-- android:text is the name, and note what stands below it. -->
+    <declare-styleable name="OptionRow">
+        <attr name="android:text" />
+        <attr name="note" format="string" />
+        <attr name="end" format="enum">
+            <enum name="nothing" value="0" />
+            <enum name="arrow" value="1" />
+            <enum name="toggle" value="2" />
+        </attr>
+    </declare-styleable>
+</resources>

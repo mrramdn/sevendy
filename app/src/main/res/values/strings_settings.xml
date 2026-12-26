@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- "Pengaturan": the reminders. -->
+    <string name="settings_reminders">Pengingat</string>
+    <string name="settings_off_title">Pengingat belum menyala</string>
+    <string name="settings_off_text">Sevendy tidak bisa mengingatkanmu sebelum notifikasi diizinkan.</string>
+    <string name="settings_off_button">Izinkan notifikasi</string>
+    <string name="settings_channel_title">Ada pengingat yang dimatikan</string>
+    <string name="settings_channel_text">Sebagian pengingat Sevendy dimatikan di pengaturan ponsel, jadi tidak akan muncul.</string>
+    <string name="settings_inexact_title">Pengingat bisa terlambat</string>
+    <string name="settings_inexact_text">Alarm tepat waktu belum diizinkan, jadi pengingat bisa terlambat beberapa menit.</string>
+    <string name="settings_open_phone">Buka pengaturan ponsel</string>
+    <string name="settings_classes">Kelas mingguan</string>
+    <string name="settings_classes_note">15 menit sebelum mulai, juga untuk acara mingguan</string>
+    <string name="settings_changes">Ujian, tugas, acara, dan kelas yang berubah</string>
+    <string name="settings_changes_note">Jam 19.00 malam sebelumnya, lalu sekali lagi di harinya</string>
+    <string name="settings_distance">Ingatkan lebih awal kalau masih jauh</string>
+    <string name="settings_distance_note">Satu jam sebelum kelas, kalau kamu lebih dari 3 km dari kampus</string>
+    <string name="settings_distance_on">Satu jam sebelum kelas, kalau kamu lebih dari 3 km dari kampus (%1$s)</string>
+    <string name="settings_distance_needs_permission">Belum bisa dicek saat aplikasi tertutup. Ketuk untuk mengizinkan.</string>
+    <string name="settings_distance_location_off">Lokasi ponselmu mati, jadi jaraknya tidak bisa dicek. Ketuk untuk menyalakan.</string>
+    <string name="settings_distance_needs_classes">Hanya jalan kalau pengingat kelas mingguan menyala.</string>
+    <string name="settings_test">Coba satu pengingat</string>
+    <string name="settings_test_shown">Contohnya muncul di notifikasi.</string>
+    <string name="settings_test_off">Contohnya tidak bisa muncul. Izinkan notifikasi Sevendy dulu.</string>
+    <string name="settings_test_channel_off">Contohnya tidak bisa muncul. Nyalakan dulu “Pengingat di hari yang sama” di pengaturan ponsel.</string>
+    <string name="settings_autostart">Pengingat tidak muncul?</string>
+    <string name="settings_autostart_note">Di ponsel ini, nyalakan juga Mulai otomatis untuk Sevendy. Ikon alarm di atas layar bisa juga dari pengingat Sevendy.</string>
+
+    <!-- The data. -->
+    <string name="settings_data">Data</string>
+    <string name="settings_reading">Baca pesan dengan Claude</string>
+    <string name="settings_reading_on">Diizinkan %s</string>
+    <string name="settings_reading_off">Belum diizinkan</string>
+    <string name="settings_consent_text">Teks dan gambar yang kamu tempel, pilih, atau bagikan dikirim lewat server Sevendy ke Claude, AI buatan Anthropic, untuk dicari jadwalnya. Sevendy tidak menyimpannya di server.\n\nCatatanmu tetap di ponsel. Hanya catatan tempat kamu mengetuk “Cari jadwal di catatan ini” yang ikut dikirim.\n\nDari teks, nama dan nomor pengirim dibuang dulu kalau dikenali, nama lain ikut terkirim. Gambar dikirim apa adanya, dengan semua yang terlihat di dalamnya.</string>
+    <string name="settings_allow">Izinkan</string>
+    <string name="settings_backup">Simpan cadangan</string>
+    <string name="settings_backup_note">Semua jadwal dan catatanmu ke satu file</string>
+    <string name="settings_backup_saved">Cadangan tersimpan</string>
+    <string name="settings_backup_failed">Cadangan belum tersimpan. Coba simpan di tempat lain.</string>
+    <string name="settings_restore">Pulihkan dari cadangan</string>
+    <string name="settings_restore_note">Jadwal dan catatan yang ada sekarang diganti</string>
+    <string name="settings_restore_title">Pulihkan cadangan ini?</string>
+    <!-- %s is a list of the next three, without what there is none of. -->
+    <string name="settings_restore_text">Berisi %s. Jadwal dan catatan yang ada sekarang diganti.</string>
+    <string name="settings_restore_classes">%d kelas mingguan</string>
+    <string name="settings_restore_events">%d jadwal</string>
+    <string name="settings_restore_notes">%d catatan</string>
+    <string name="settings_restore_nothing">Cadangan ini kosong. Kalau dipulihkan, jadwal dan catatan yang ada sekarang hilang.</string>
+    <string name="settings_restore_now">Pulihkan</string>
+    <string name="settings_restored">Cadangan dipulihkan</string>
+    <string name="settings_no_backup">File ini bukan cadangan Sevendy.</string>
+    <string name="settings_no_room">Cadangan belum dipulihkan. Ruang penyimpanan ponselmu penuh.</string>
+    <string name="settings_newer_backup">Cadangan ini dari Sevendy versi yang lebih baru. Perbarui dulu aplikasinya.</string>
+    <string name="settings_cannot_open">File itu tidak bisa dibuka. Pilih lagi, atau salin dulu ke ponsel ini.</string>
+    <string name="settings_forget">Hapus semua data</string>
+    <string name="settings_forget_note">Jadwal, pesan, catatan, dan pengaturanmu</string>
+    <string name="settings_forget_title">Hapus semua data?</string>
+    <string name="settings_forget_text">Jadwal, pesan, catatan, dan pengaturanmu dihapus dari ponsel ini. Ini tidak bisa diurungkan.</string>
+    <string name="settings_forget_now">Hapus semua</string>
+    <string name="settings_backup_first">Simpan cadangan dulu</string>
+    <string name="settings_forgotten">Semua data dihapus</string>
+    <string name="settings_not_forgotten">Belum ada yang dihapus. Ruang penyimpanan ponselmu penuh.</string>
+
+    <!-- About the app. -->
+    <string name="settings_about">Tentang</string>
+    <string name="settings_privacy">Kebijakan privasi</string>
+    <string name="settings_licences">Lisensi</string>
+    <string name="settings_version">Versi</string>
+
+    <!-- "Kebijakan privasi". It only says what the app and the server do: change it together with them. -->
+    <string name="privacy_intro">Sevendy adalah tugas kuliah enam mahasiswa. Aplikasinya tidak punya akun, iklan, atau pelacak.</string>
+    <string name="privacy_phone_title">Yang tetap di ponselmu</string>
+    <string name="privacy_phone">Jadwal, pesan asal tiap jadwal, catatan, pengaturan, dan letak kampusmu disimpan di ponsel ini saja. Sevendy tidak ikut dalam cadangan otomatis Android.</string>
+    <string name="privacy_copied">Yang kamu salin baru dilihat Sevendy sesudah kamu mengetuk “Tempel pesan” atau “Tempel teks”.</string>
+    <string name="privacy_sent_title">Yang dikirim untuk dibaca</string>
+    <string name="privacy_sent">Sesudah kamu mengizinkan, teks atau gambar yang kamu tempel, pilih, atau bagikan ke Sevendy dikirim ke server Sevendy. Server meneruskannya ke Claude, AI buatan Anthropic, untuk dicari jadwalnya, lalu mengirim hasilnya ke ponselmu. Catatan hanya dikirim kalau kamu mengetuk “Cari jadwal di catatan ini”, dan hanya catatan itu, bersama nama mata kuliahnya. Pengirimannya lewat Cloudflare, layanan yang menjaga server itu dari serangan.</string>
+    <string name="privacy_names">Dari teks yang disalin dari WhatsApp, nama atau nomor pengirim di awal pesan dibuang dulu kalau bentuknya dikenali. Nama di dalam isi pesan tetap ikut. Gambar dikirim dengan semua yang terlihat di dalamnya.</string>
+    <string name="privacy_stop">Izin ini bisa dicabut kapan saja di Pengaturan. Tanpa izin, tidak ada pesan atau catatan yang dikirim, dan jadwal tetap bisa ditulis sendiri.</string>
+    <string name="privacy_server_title">Yang disimpan server</string>
+    <string name="privacy_server">Isi pesan, gambar, dan catatanmu tidak disimpan dan tidak dicatat di server Sevendy. Bersama tiap pesan, ponselmu mengirim nomor acak yang dibuat untuk pemasangan aplikasi ini. Server menyimpan nomor itu dalam bentuk tersamar (hash) bersama jumlah pesan yang dibaca hari itu, untuk membatasi pemakaian harian. Hitungan itu dikosongkan saat pesan pertama hari berikutnya masuk. Yang tetap disimpan hanya panjang teks yang diolah Claude setiap hari dari semua pengguna, untuk menghitung biaya.</string>
+    <string name="privacy_log">Untuk tiap pesan, server juga mencatat waktu, kode permintaan dari server dan dari Claude, berhasil atau tidaknya, lama proses, dan panjang teks yang diolah Claude. Alamat internetmu tidak dicatat. Alamat itu hanya diingat sebentar di memori server, untuk membatasi permintaan yang terlalu cepat.</string>
+    <string name="privacy_anthropic_title">Anthropic</string>
+    <string name="privacy_anthropic">Anthropic menerima teks atau gambarnya untuk dibaca Claude, tanpa nomor acak tadi. Sevendy tidak mengatur berapa lama Anthropic menyimpannya. Itu mengikuti ketentuan Anthropic.</string>
+    <string name="privacy_location_title">Lokasi</string>
+    <string name="privacy_location">Lokasi hanya dipakai kalau kamu menyalakan “Ingatkan lebih awal kalau masih jauh”. Satu jam sebelum kelas mingguan, Sevendy melihat perkiraan lokasimu satu kali dan menghitung jaraknya ke kampus di ponsel ini. Lokasi itu tidak disimpan dan tidak dikirim.</string>
+    <string name="privacy_places">Saat kamu mencari kampus, nama tempatnya dicari lewat layanan alamat di ponselmu, biasanya milik Google. Kata yang kamu ketik, atau titik lokasi saat kamu mengetuk “Pakai lokasi sekarang”, dikirim ke layanan itu dan bukan ke server Sevendy.</string>
+    <string name="privacy_backup_title">File cadangan</string>
+    <string name="privacy_backup">File cadangan berisi semua jadwal beserta pesannya dan semua catatan, dan tidak dikunci. File itu hanya ada di tempat yang kamu pilih, dan siapa pun yang mendapatnya bisa membacanya.</string>
+    <string name="privacy_delete_title">Menghapus semuanya</string>
+    <string name="privacy_delete">Ketuk “Hapus semua data” di Pengaturan. Jadwal, pesan, catatan, pengaturan, letak kampus, izin membaca, dan nomor acak tadi dihapus dari ponsel ini. File cadangan yang kamu buat harus kamu hapus sendiri.</string>
+    <string name="privacy_contact_title">Pertanyaan</string>
+    <string name="privacy_contact">Hubungi tim Sevendy di [kontak tim].</string>
+
+    <!-- "Lisensi". The names and the lines about copyright are not translated. -->
+    <string name="licences_intro">Sevendy memakai karya berikut. Ketuk salah satu untuk membuka halamannya.</string>
+    <string name="settings_font" translatable="false">Instrument Sans</string>
+    <string name="settings_font_note" translatable="false">Copyright 2022 The Instrument Sans Project Authors\nSIL Open Font License 1.1</string>
+    <string name="settings_font_link" translatable="false">https://github.com/Instrument/instrument-sans</string>
+    <string name="settings_androidx" translatable="false">AndroidX</string>
+    <string name="settings_androidx_note" translatable="false">Copyright The Android Open Source Project\nApache License 2.0</string>
+    <string name="settings_androidx_link" translatable="false">https://github.com/androidx/androidx</string>
+    <string name="settings_material" translatable="false">Material Components for Android</string>
+    <string name="settings_material_note" translatable="false">Copyright The Android Open Source Project\nApache License 2.0</string>
+    <string name="settings_material_link" translatable="false">https://github.com/material-components/material-components-android</string>
+    <string name="settings_kotlin" translatable="false">Kotlin, kotlinx.coroutines, kotlinx.serialization</string>
+    <string name="settings_kotlin_note" translatable="false">Copyright JetBrains s.r.o. and Kotlin Programming Language contributors\nApache License 2.0</string>
+    <string name="settings_kotlin_link" translatable="false">https://github.com/JetBrains/kotlin</string>
+    <string name="settings_apache">Teks Apache License 2.0</string>
+    <string name="settings_apache_note" translatable="false">apache.org</string>
+    <string name="settings_apache_link" translatable="false">https://www.apache.org/licenses/LICENSE-2.0</string>
+    <string name="licences_ofl_title">Lisensi huruf Instrument Sans</string>
+
+    <!-- The sheet that asks where the campus is. -->
+    <string name="campus_title">Di mana kampusmu?</string>
+    <string name="campus_text">Cari namanya, atau pakai lokasi sekarang kalau kamu sedang di kampus.</string>
+    <!-- Short enough for one line when the text is twice as large. -->
+    <string name="campus_words">Nama kampus atau alamat</string>
+    <string name="campus_words_example">Contoh: ITB</string>
+    <string name="campus_search">Cari</string>
+    <string name="campus_here">Pakai lokasi sekarang</string>
+    <string name="campus_looking">Sedang mencari…</string>
+    <string name="campus_use">Pakai ini</string>
+    <string name="campus_unnamed">Lokasi pilihanmu</string>
+    <string name="campus_not_found">Tidak ketemu. Coba tulis nama lengkapnya, atau tambahkan kotanya.</string>
+    <string name="campus_offline">Pencarian alamat tidak menjawab. Cek internetmu, lalu coba lagi.</string>
+    <string name="campus_no_search">Ponsel ini tidak bisa mencari alamat. Pakai lokasi sekarang saat kamu di kampus.</string>
+    <string name="campus_no_location">Lokasimu belum ketemu. Cek apakah lokasi ponsel menyala, atau cari nama kampusnya.</string>
+    <string name="campus_refused">Lokasi belum diizinkan. Kamu masih bisa mencari nama kampusnya.</string>
+    <string name="campus_allow_title">Cek jarak saat aplikasi tertutup</string>
+    <string name="campus_allow_text">Satu jam sebelum kelas, Sevendy melihat lokasimu satu kali untuk menghitung jarak ke kampus, juga saat aplikasinya tertutup. Lokasimu tidak disimpan dan tidak dikirim.</string>
+    <string name="campus_allow_roughly">Izinkan dulu perkiraan lokasimu. Lokasi persisnya tidak perlu.</string>
+    <string name="campus_allow_in_question">Pilih “Izinkan sepanjang waktu” di pertanyaan berikutnya.</string>
+    <string name="campus_allow_in_settings">Di halaman yang terbuka, pilih “%1$s”.</string>
+    <string name="campus_always">Izinkan sepanjang waktu</string>
+    <string name="campus_allow">Izinkan lokasi</string>
+    <string name="campus_open_settings">Buka izin lokasi</string>
+    <string name="campus_later">Nanti saja</string>
+    <string name="campus_off">Matikan saja</string>
+</resources>

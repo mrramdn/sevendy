@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- The components of Material take their colours and fonts from here, also the pickers and the dialogs. -->
+    <style name="Theme.Sevendy" parent="Theme.Material3Expressive.DayNight.NoActionBar">
+        <item name="android:colorBackground">@color/ground</item>
+        <item name="colorOnBackground">@color/text</item>
+        <item name="colorSurface">@color/ground</item>
+        <item name="colorOnSurface">@color/text</item>
+        <item name="colorOnSurfaceVariant">@color/quiet</item>
+        <item name="colorSurfaceVariant">@color/tray</item>
+        <item name="colorSurfaceContainerLowest">@color/ground</item>
+        <item name="colorSurfaceContainerLow">@color/sheet</item>
+        <item name="colorSurfaceContainer">@color/sheet</item>
+        <item name="colorSurfaceContainerHigh">@color/sheet</item>
+        <item name="colorSurfaceContainerHighest">@color/tray</item>
+        <item name="colorSurfaceInverse">@color/main</item>
+        <item name="colorOnSurfaceInverse">@color/on_main</item>
+        <item name="colorPrimaryInverse">@color/on_main</item>
+        <item name="colorPrimary">@color/main</item>
+        <item name="colorOnPrimary">@color/on_main</item>
+        <item name="colorPrimaryContainer">@color/main</item>
+        <item name="colorOnPrimaryContainer">@color/on_main</item>
+        <item name="colorSecondary">@color/main</item>
+        <item name="colorOnSecondary">@color/on_main</item>
+        <item name="colorSecondaryContainer">@color/tray</item>
+        <item name="colorOnSecondaryContainer">@color/text</item>
+        <item name="colorTertiary">@color/main</item>
+        <item name="colorOnTertiary">@color/on_main</item>
+        <item name="colorTertiaryContainer">@color/tray</item>
+        <item name="colorOnTertiaryContainer">@color/text</item>
+        <item name="colorOutline">@color/quiet</item>
+        <item name="colorOutlineVariant">@color/line</item>
+        <item name="colorError">@color/danger</item>
+        <item name="colorOnError">@color/on_danger</item>
+        <!-- Sheets and dialogs have exactly the colour "sheet". Otherwise Material mixes some of the black into it. -->
+        <item name="elevationOverlayEnabled">false</item>
+        <item name="android:textColorPrimary">@color/text</item>
+        <item name="android:textColorSecondary">@color/quiet</item>
+
+        <!-- Not with fontFamily here: that would win from the weights that the styles for text ask for. -->
+        <item name="android:textAppearance">@style/Text.Sevendy</item>
+        <item name="android:textAppearanceSmall">@style/Text.Sevendy.Small</item>
+        <item name="textAppearanceLargePopupMenu">@style/Text.Sevendy</item>
+        <item name="textAppearanceSmallPopupMenu">@style/Text.Sevendy.Small</item>
+        <item name="popupMenuStyle">@style/Widget.Sevendy.Menu</item>
+        <item name="textAppearanceHeadlineLarge">@style/Text.Sevendy.Title</item>
+        <item name="textAppearanceHeadlineMedium">@style/Text.Sevendy.Title</item>
+        <item name="textAppearanceHeadlineSmall">@style/Text.Sevendy.Title</item>
+        <item name="textAppearanceTitleLarge">@style/Text.Sevendy.Title</item>
+        <item name="textAppearanceTitleMedium">@style/Text.Sevendy.Name</item>
+        <item name="textAppearanceTitleSmall">@style/Text.Sevendy.Strong</item>
+        <item name="textAppearanceBodyLarge">@style/Text.Sevendy</item>
+        <item name="textAppearanceBodyMedium">@style/Text.Sevendy</item>
+        <item name="textAppearanceBodySmall">@style/Text.Sevendy.Small</item>
+        <item name="textAppearanceLabelLarge">@style/Text.Sevendy.Strong</item>
+        <item name="textAppearanceLabelMedium">@style/Text.Sevendy.Small</item>
+        <item name="textAppearanceLabelSmall">@style/Text.Sevendy.Small</item>
+
+        <item name="materialButtonToggleGroupStyle">@style/Widget.Sevendy.Choices</item>
+        <item name="chipStyle">@style/Widget.Sevendy.Chip</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Sevendy.BottomSheet</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Sevendy.Dialog</item>
+        <item name="snackbarStyle">@style/Widget.Sevendy.Snackbar</item>
+        <item name="textInputStyle">@style/Widget.Sevendy.Field</item>
+    </style>
+
+    <style name="ThemeOverlay.Sevendy.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="android:backgroundDimAmount">0.6</item>
+        <item name="bottomSheetStyle">@style/Widget.Sevendy.BottomSheet</item>
+        <!-- What the style of a button leaves open comes from here. Material's own would cut long words off. -->
+        <item name="materialButtonStyle">@style/Widget.Sevendy.Button</item>
+    </style>
+
+    <style name="ThemeOverlay.Sevendy.Dialog" parent="ThemeOverlay.Material3Expressive.MaterialAlertDialog">
+        <item name="alertDialogStyle">@style/Dialog.Sevendy</item>
+    </style>
+
+    <style name="Dialog.Sevendy" parent="MaterialAlertDialog.Material3Expressive">
+        <item name="listItemLayout">@layout/item_way</item>
+    </style>
+
+    <style name="Widget.Sevendy.Menu" parent="Widget.Material3.PopupMenu">
+        <item name="android:popupBackground">@drawable/menu</item>
+        <item name="android:popupElevation">8dp</item>
+    </style>
+
+    <!-- As wide as the buttons below it, and as round as a field. -->
+    <style name="Widget.Sevendy.Snackbar" parent="Widget.Material3.Snackbar">
+        <item name="android:layout_margin">@dimen/side</item>
+        <item name="shapeAppearance">@style/Shape.Sevendy.Field</item>
+    </style>
+
+    <style name="Widget.Sevendy.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/sheet</item>
+        <item name="shapeAppearance">@style/Shape.Sevendy.Sheet</item>
+        <item name="shapeAppearanceOverlay">@null</item>
+        <item name="shouldRemoveExpandedCorners">false</item>
+        <item name="android:maxWidth">640dp</item>
+    </style>
+
+    <!-- For the sheet that lies over the chat of another app. -->
+    <style name="Theme.Sevendy.Over">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+    </style>
+</resources>

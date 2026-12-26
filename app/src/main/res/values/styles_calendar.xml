@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- The week. -->
+    <dimen name="week_gutter">36dp</dimen>
+    <dimen name="week_end">8dp</dimen>
+    <dimen name="week_title">13.5sp</dimen>
+    <!-- "Programming" just fits a column of a five day week like this. -->
+    <dimen name="week_title_smallest">11sp</dimen>
+    <dimen name="week_title_line">16sp</dimen>
+    <dimen name="week_place">12sp</dimen>
+    <dimen name="week_place_line">15sp</dimen>
+    <dimen name="week_hour">12sp</dimen>
+
+    <!-- The month. -->
+    <dimen name="month_name">13sp</dimen>
+    <dimen name="month_number">15sp</dimen>
+    <dimen name="month_label">11.5sp</dimen>
+
+    <!-- Room for the button "Kembali ke minggu ini", which lies over the end of the page. -->
+    <dimen name="calendar_end">24dp</dimen>
+    <dimen name="calendar_end_with_button">72dp</dimen>
+
+    <!-- The corners of the sheet with the details, the same as in Shape.Sevendy.Sheet. -->
+    <dimen name="details_corner">28dp</dimen>
+
+    <!-- The number of a day above its column. -->
+    <style name="Text.Sevendy.WeekNumber" parent="Text.Sevendy.Name">
+        <item name="android:fontFeatureSettings">tnum</item>
+    </style>
+
+    <style name="Text.Sevendy.WeekGutter" parent="Text.Sevendy.Small.Quiet">
+        <item name="android:textSize">11sp</item>
+        <item name="lineHeight">14sp</item>
+    </style>
+
+    <!-- The hours in the head of the details. -->
+    <style name="Text.Sevendy.DetailsHours" parent="Text.Sevendy.Name">
+        <item name="android:textSize">22sp</item>
+        <item name="android:letterSpacing">-0.015</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+        <item name="lineHeight">28sp</item>
+    </style>
+</resources>

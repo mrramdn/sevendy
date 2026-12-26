@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The home screen draws the widget and cannot use the font of the app, so this is the one of the phone. -->
+    <style name="Text.Widget" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textColor">@color/text</item>
+        <item name="android:textSize">@dimen/widget_text</item>
+    </style>
+
+    <!-- With a second line when it needs one. Without the room that a font has above its first line and below its last,
+         or that would be left open between every two texts. -->
+    <style name="Text.Widget.Wrapped">
+        <item name="android:breakStrategy">simple</item>
+        <item name="android:hyphenationFrequency">none</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:maxLines">2</item>
+    </style>
+
+    <style name="Text.Widget.Wrapped.Strong">
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="Text.Widget.Large" parent="Text.Widget.Wrapped.Strong">
+        <item name="android:textSize">@dimen/widget_large</item>
+    </style>
+
+    <style name="Text.Widget.Strong">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">@dimen/widget_strong</item>
+    </style>
+
+    <style name="Text.Widget.Hour" parent="Text.Widget.Strong">
+        <item name="android:fontFeatureSettings">tnum</item>
+    </style>
+
+    <style name="Text.Widget.End">
+        <item name="android:fontFeatureSettings">tnum</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <style name="Text.Widget.DayName">
+        <item name="android:textColor">@color/quiet</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <style name="Text.Widget.DayNumber" parent="Text.Widget.Hour">
+        <item name="android:textSize">20sp</item>
+    </style>
+</resources>

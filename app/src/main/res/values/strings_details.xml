@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- What happened to the entry, below its hours. -->
+    <string name="details_cancelled">Batal</string>
+    <string name="details_done">Sudah selesai</string>
+    <string name="details_over">Sudah lewat</string>
+    <!-- For a deadline that was not ticked off, in the words of the list. -->
+    <string name="details_overdue">Sudah lewat batas</string>
+    <string name="details_online">Online</string>
+
+    <!-- The names of the rows. -->
+    <string name="details_course">Mata kuliah</string>
+    <string name="details_bring">Bawa</string>
+    <string name="details_before">Tadinya</string>
+    <string name="details_reminder">Pengingat</string>
+    <!-- For a deadline that is so near that no reminder is left. -->
+    <string name="details_reminder_none">Tidak ada lagi</string>
+    <string name="details_reminder_off">Belum menyala, notifikasi Sevendy masih mati</string>
+    <string name="details_weekly">Setiap %1$s</string>
+    <string name="details_weekly_until">Sampai %1$s</string>
+    <string name="details_link">Tautan</string>
+    <string name="details_note">Keterangan</string>
+    <!-- Below the name of the place. -->
+    <string name="details_route">Buka rute</string>
+
+    <string name="details_message">Dari pesan</string>
+    <string name="details_earlier">Pesan sebelumnya</string>
+
+    <!-- The buttons, and what is said after them. -->
+    <string name="details_reopen">Belum selesai</string>
+    <string name="details_cancel">Tandai batal</string>
+    <string name="details_cancel_said">Ditandai batal</string>
+    <string name="details_uncancel">Tidak jadi batal</string>
+    <string name="details_uncancel_said">Tidak jadi batal</string>
+    <!-- For a class that is over, because it is not known any more whether the user was there. -->
+    <string name="details_uncancel_held_said">Tidak jadi batal, kamu dihitung masuk</string>
+    <string name="details_restore">Kembalikan ke jadwal biasa</string>
+    <string name="details_restore_said">Sudah kembali ke jadwal biasa</string>
+</resources>

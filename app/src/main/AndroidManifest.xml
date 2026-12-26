@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- An agenda may use exact alarms without asking. Android 12 does not know that permission yet. -->
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission
+        android:name="android.permission.SCHEDULE_EXACT_ALARM"
+        android:maxSdkVersion="32" />
+    <!-- Only asked for when the user wants to be reminded earlier while the campus is still far away. -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+
+    <!-- Phones of Xiaomi only let an app offer its widgets after the user allowed "Pintasan layar utama", and they only
+         list that for an app that asks for this. Nowhere else does it have any effect. -->
+    <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT" />
+
+    <!-- Without these the permission would keep the app away from tablets that cannot tell where they are. -->
+    <uses-feature
+        android:name="android.hardware.location"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.location.network"
+        android:required="false" />
+
+    <application
+        android:name=".SevendyApp"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/no_backup"
+        android:enableOnBackInvokedCallback="true"
+        android:fullBackupContent="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Sevendy"
+        android:usesCleartextTraffic="false">
+
+        <activity
+            android:name=".main.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".form.FormActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".course.CourseActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".note.NoteActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".timetable.TimetableActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".settings.SettingsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".settings.PrivacyActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".settings.LicencesActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".widget.WidgetActivity"
+            android:exported="false" />
+
+        <!-- Lies over the chat that shared a message, and is no part of the task of Sevendy itself. While it is open it
+             is in the list of recent apps, or a form that is half filled in could not be found again. -->
+        <activity
+            android:name=".sheet.SheetActivity"
+            android:autoRemoveFromRecents="true"
+            android:exported="false"
+            android:taskAffinity=""
+            android:theme="@style/Theme.Sevendy.Over" />
+
+        <!-- The door for other apps. They can share a message, but not make Sevendy read what was copied. -->
+        <activity-alias
+            android:name=".sheet.ShareTarget"
+            android:exported="true"
+            android:targetActivity=".sheet.SheetActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+                <data android:mimeType="image/*" />
+            </intent-filter>
+        </activity-alias>
+
+        <!-- The widgets. Not exported: only the system asks for them. -->
+        <receiver
+            android:name=".widget.NextWidget"
+            android:exported="false"
+            android:label="@string/widget_next">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_next" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.AgendaWidget"
+            android:exported="false"
+            android:label="@string/widget_agenda">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_agenda" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.TasksWidget"
+            android:exported="false"
+            android:label="@string/widget_tasks">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_tasks" />
+        </receiver>
+
+        <!-- The check of a task in a widget. -->
+        <receiver
+            android:name=".widget.CheckReceiver"
+            android:exported="false" />
+
+        <!-- Android says that a widget from the page "Widget" is on the home screen. -->
+        <receiver
+            android:name=".widget.PlacedReceiver"
+            android:exported="false" />
+
+        <receiver
+            android:name=".remind.ReminderReceiver"
+            android:exported="false" />
+
+        <!-- "Tandai selesai" on a reminder. -->
+        <receiver
+            android:name=".remind.DoneReceiver"
+            android:exported="false" />
+
+        <!-- Not exported: the system reaches it anyway, other apps have no business here. -->
+        <receiver
+            android:name=".remind.SystemReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

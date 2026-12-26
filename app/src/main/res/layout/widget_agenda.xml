@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- By this id Android lets the widget grow into the app when it is opened. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_ground"
+    android:padding="8dp">
+
+    <LinearLayout
+        android:id="@+id/widget_rows"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical" />
+
+    <TextView
+        android:id="@+id/widget_nothing"
+        style="@style/Text.Widget.Strong"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:maxLines="3"
+        android:padding="8dp"
+        tools:text="@string/nothing_planned" />
+</FrameLayout>

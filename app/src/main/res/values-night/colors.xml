@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="notification">@color/launcher_background</color>
+    <color name="ground">#121114</color>
+    <color name="ground_clear">#00121114</color>
+    <color name="text">#F5F4F7</color>
+    <color name="quiet">#A8A5B0</color>
+    <color name="tray">#26242A</color>
+    <color name="line">#3A3740</color>
+    <color name="main">#F5F4F7</color>
+    <color name="on_main">#17161A</color>
+    <color name="sheet">#1C1B1F</color>
+    <color name="now">#FF8A80</color>
+    <color name="danger">#FF9A94</color>
+    <color name="on_danger">#2D0C0B</color>
+
+    <array name="course_tint">
+        <item>#1E335A</item>
+        <item>#4F2A00</item>
+        <item>#0D3F20</item>
+        <item>#502238</item>
+        <item>#3A2A54</item>
+        <item>#013C41</item>
+        <item>#542220</item>
+        <item>#3C340F</item>
+        <item>#333138</item>
+    </array>
+
+    <array name="course_text">
+        <item>#DCE9FF</item>
+        <item>#FFE2CA</item>
+        <item>#D3F1D9</item>
+        <item>#FFDDEB</item>
+        <item>#EBE3FF</item>
+        <item>#C6F1F6</item>
+        <item>#FFDFDC</item>
+        <item>#EFE9C7</item>
+        <item>#ECEAF0</item>
+    </array>
+
+    <array name="course_solid">
+        <item>#9BBEFE</item>
+        <item>#F3AD6D</item>
+        <item>#82D399</item>
+        <item>#F79EC5</item>
+        <item>#C9ADFD</item>
+        <item>#4ED3E1</item>
+        <item>#FEA199</item>
+        <item>#D1BE63</item>
+        <item>#C9C6D1</item>
+    </array>
+
+    <array name="course_on_solid">
+        <item>#0A1731</item>
+        <item>#281200</item>
+        <item>#001F0B</item>
+        <item>#2A0C1B</item>
+        <item>#1C112D</item>
+        <item>#011D20</item>
+        <item>#2D0C0B</item>
+        <item>#1E1800</item>
+        <item>#1B1A1E</item>
+    </array>
+</resources>

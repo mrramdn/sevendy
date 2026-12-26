@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- One row of eight. The first and the last dot stand level with the sides of the fields above them. -->
+    <integer name="form_colors_in_a_row">8</integer>
+</resources>

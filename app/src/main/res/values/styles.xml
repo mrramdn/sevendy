@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Text. The three files in res/font are three weights of the same font. -->
+
+    <style name="Text.Sevendy" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/regular</item>
+        <item name="fontFamily">@font/regular</item>
+        <item name="android:textSize">15sp</item>
+        <item name="lineHeight">20sp</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+    </style>
+
+    <style name="Text.Sevendy.Quiet">
+        <item name="android:textColor">?android:attr/textColorSecondary</item>
+    </style>
+
+    <style name="Text.Sevendy.Strong">
+        <item name="android:fontFamily">@font/semibold</item>
+        <item name="fontFamily">@font/semibold</item>
+    </style>
+
+    <!-- A message of somebody else, with more room between the lines for the marks. -->
+    <style name="Text.Sevendy.Message">
+        <item name="lineHeight">24sp</item>
+    </style>
+
+    <style name="Text.Sevendy.Small">
+        <item name="android:textSize">13sp</item>
+        <item name="lineHeight">17sp</item>
+    </style>
+
+    <style name="Text.Sevendy.Small.Quiet">
+        <item name="android:textColor">?android:attr/textColorSecondary</item>
+    </style>
+
+    <style name="Text.Sevendy.Small.Strong">
+        <item name="android:fontFamily">@font/semibold</item>
+        <item name="fontFamily">@font/semibold</item>
+    </style>
+
+    <!-- The name of an entry and what is written on a large button. -->
+    <style name="Text.Sevendy.Name">
+        <item name="android:fontFamily">@font/semibold</item>
+        <item name="fontFamily">@font/semibold</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:letterSpacing">-0.005</item>
+        <item name="lineHeight">22sp</item>
+    </style>
+
+    <!-- What stands next to a large title. -->
+    <style name="Text.Sevendy.Large">
+        <item name="android:textSize">17sp</item>
+        <item name="lineHeight">24sp</item>
+    </style>
+
+    <!-- The minutes that are left. -->
+    <style name="Text.Sevendy.Number" parent="Text.Sevendy.Name">
+        <item name="android:textSize">40sp</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="lineHeight">44sp</item>
+    </style>
+
+    <!-- What was filled in: in a field, in a row of the settings. -->
+    <style name="Text.Sevendy.Value" parent="Text.Sevendy.Name">
+        <item name="android:fontFamily">@font/medium</item>
+        <item name="fontFamily">@font/medium</item>
+    </style>
+
+    <!-- tnum: every digit is equally wide, so hours stand straight below each other. -->
+    <style name="Text.Sevendy.Hour" parent="Text.Sevendy.Name">
+        <item name="android:textSize">18sp</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+    </style>
+
+    <!-- The number of a day. -->
+    <style name="Text.Sevendy.Day" parent="Text.Sevendy.Hour">
+        <item name="android:textSize">22sp</item>
+        <item name="lineHeight">26sp</item>
+    </style>
+
+    <style name="Text.Sevendy.Title" parent="Text.Sevendy.Name">
+        <item name="android:textSize">24sp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="lineHeight">30sp</item>
+    </style>
+
+    <style name="Text.Sevendy.Title.Main">
+        <item name="android:textSize">26sp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="lineHeight">32sp</item>
+    </style>
+
+    <!-- Buttons. -->
+
+    <style name="Widget.Sevendy.Button" parent="Widget.Material3.Button">
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:maxWidth">640dp</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:textAppearance">@style/Text.Sevendy.Name</item>
+        <item name="android:textColor">@color/on_button</item>
+        <item name="backgroundTint">@color/button</item>
+        <item name="elevation">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="shapeAppearance">@style/Shape.Sevendy.Button</item>
+    </style>
+
+    <style name="Widget.Sevendy.Button.Quiet">
+        <item name="android:textColor">@color/text</item>
+        <item name="backgroundTint">@color/tray</item>
+        <item name="rippleColor">@color/ripple</item>
+    </style>
+
+    <!-- Only words. For what is there when somebody looks for it. -->
+    <style name="Widget.Sevendy.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:maxWidth">640dp</item>
+        <item name="android:minHeight">@dimen/touch</item>
+        <item name="android:minWidth">@dimen/touch</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:textAppearance">@style/Text.Sevendy.Strong</item>
+        <item name="android:textColor">@color/text</item>
+        <item name="rippleColor">@color/ripple</item>
+        <item name="shapeAppearance">@style/Shape.Sevendy.Field</item>
+    </style>
+
+    <!-- In a block, in the strong colour of its course. The code gives it that. -->
+    <style name="Widget.Sevendy.Button.Inside">
+        <item name="android:minHeight">@dimen/touch</item>
+        <item name="android:textAppearance">@style/Text.Sevendy.Strong</item>
+        <item name="shapeAppearance">@style/Shape.Sevendy.Inside</item>
+    </style>
+
+    <!-- One of a few choices that stand against each other in a Widget.Sevendy.Choices. -->
+    <style name="Widget.Sevendy.Button.Choice">
+        <item name="android:checkable">true</item>
+        <item name="android:minHeight">@dimen/touch</item>
+        <item name="android:minWidth">@dimen/touch</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:textAppearance">@style/Text.Sevendy.Strong</item>
+        <item name="android:textColor">@color/on_choice</item>
+        <item name="backgroundTint">@color/choice</item>
+        <item name="rippleColor">@color/ripple</item>
+    </style>
+
+    <!-- "Hari", "Minggu" and "Bulan": lower than it can be touched, and with letters that shrink when they must. -->
+    <style name="Widget.Sevendy.Button.Segment" parent="Widget.Sevendy.Button.Choice">
+        <item name="android:insetTop">4dp</item>
+        <item name="android:insetBottom">4dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="autoSizeMaxTextSize">15sp</item>
+        <item name="autoSizeMinTextSize">10sp</item>
+        <item name="autoSizeTextType">uniform</item>
+        <item name="android:textColor">@color/on_segment</item>
+    </style>
+
+    <!-- Lies over what is there, for as long as it is of use. -->
+    <style name="Widget.Sevendy.Button.Floating">
+        <item name="android:insetTop">4dp</item>
+        <item name="android:insetBottom">4dp</item>
+        <item name="android:minHeight">@dimen/touch</item>
+        <item name="android:paddingStart">18dp</item>
+        <item name="android:paddingEnd">18dp</item>
+        <item name="android:textAppearance">@style/Text.Sevendy.Strong</item>
+        <item name="shapeAppearance">@style/Shape.Sevendy.Choices</item>
+    </style>
+
+    <!-- A row that opens something. -->
+    <style name="Widget.Sevendy.Row" parent="">
+        <item name="android:background">@drawable/tray_touch</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:minHeight">72dp</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:paddingStart">18dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+    </style>
+
+    <!-- One of several things that can be picked, in a ChipGroup: a kind of entry, a day of the week. -->
+    <style name="Widget.Sevendy.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="android:textAppearance">@style/Text.Sevendy.Strong</item>
+        <item name="android:textColor">@color/on_choice</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="chipBackgroundColor">@color/choice</item>
+        <item name="chipCornerRadius">14dp</item>
+        <item name="chipEndPadding">12dp</item>
+        <item name="chipMinHeight">44dp</item>
+        <item name="chipMinTouchTargetSize">@dimen/touch</item>
+        <item name="chipStartPadding">12dp</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="rippleColor">@color/ripple</item>
+        <item name="textEndPadding">2dp</item>
+        <item name="textStartPadding">2dp</item>
+    </style>
+
+    <style name="Widget.Sevendy.Choices" parent="Widget.Material3Expressive.MaterialButtonToggleGroup">
+        <item name="shapeAppearance">@style/Shape.Sevendy.Choices</item>
+        <item name="selectionRequired">true</item>
+        <item name="singleSelection">true</item>
+    </style>
+
+    <!-- A picture without words. Always with a contentDescription. -->
+    <style name="Widget.Sevendy.Icon" parent="">
+        <item name="android:layout_width">@dimen/touch</item>
+        <item name="android:layout_height">@dimen/touch</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:scaleType">center</item>
+        <item name="tint">?android:attr/textColorPrimary</item>
+    </style>
+
+    <!-- Fields. -->
+
+    <style name="Widget.Sevendy.Field" parent="Widget.Material3.TextInputLayout.FilledBox">
+        <item name="boxBackgroundColor">@color/tray</item>
+        <item name="boxStrokeWidth">0dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="boxStrokeColor">@color/text</item>
+        <item name="android:textColorHint">@color/quiet</item>
+        <item name="hintTextColor">@color/quiet</item>
+        <item name="shapeAppearance">@style/Shape.Sevendy.Field</item>
+        <item name="shapeAppearanceOverlay">@null</item>
+    </style>
+
+    <style name="Shape.Sevendy.Button" parent="">
+        <item name="cornerSize">18dp</item>
+    </style>
+
+    <style name="Shape.Sevendy.Inside" parent="">
+        <item name="cornerSize">14dp</item>
+    </style>
+
+    <style name="Shape.Sevendy.Choices" parent="">
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="Shape.Sevendy.Field" parent="">
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="Shape.Sevendy.Sheet" parent="">
+        <item name="cornerSizeTopLeft">28dp</item>
+        <item name="cornerSizeTopRight">28dp</item>
+    </style>
+</resources>

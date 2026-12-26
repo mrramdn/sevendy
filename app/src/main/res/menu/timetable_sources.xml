@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/timetable_picture"
+        android:title="@string/timetable_picture" />
+    <item
+        android:id="@+id/timetable_paste"
+        android:title="@string/timetable_paste" />
+</menu>

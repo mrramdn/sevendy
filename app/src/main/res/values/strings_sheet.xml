@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The message that came in. -->
+    <string name="sheet_message">Isi pesannya</string>
+    <string name="sheet_message_to_send">Yang akan dikirim</string>
+    <string name="sheet_message_copied">Yang kamu salin</string>
+    <string name="sheet_picture">Gambarnya</string>
+    <string name="sheet_enlarge">Perbesar gambar</string>
+    <string name="sheet_shrink">Perkecil gambar</string>
+    <string name="sheet_caption">Gambar ini punya keterangan yang belum dibaca.</string>
+    <string name="sheet_read_caption">Baca keterangannya</string>
+
+    <!-- Before it is read. -->
+    <string name="sheet_consent_text">Teks ini dikirim lewat server Sevendy ke Claude, AI buatan Anthropic, untuk dicari jadwalnya. Sevendy tidak menyimpannya di server. Nama dan nomor pengirim dibuang dulu kalau dikenali, nama lain ikut terkirim.\n\nIzin ini berlaku juga untuk pesan berikutnya dan catatan yang kamu minta dibaca. Gambar dikirim apa adanya, dengan semua yang terlihat di dalamnya.</string>
+    <string name="sheet_consent_picture_title">Boleh gambarnya dibaca Claude?</string>
+    <string name="sheet_consent_picture_text">Gambar ini dikirim lewat server Sevendy ke Claude, AI buatan Anthropic, untuk dicari jadwalnya. Sevendy tidak menyimpannya di server. Gambar dikirim apa adanya, jadi nama dan nomor yang terlihat di situ ikut terkirim.\n\nIzin ini berlaku juga untuk pesan berikutnya dan catatan yang kamu minta dibaca.</string>
+    <string name="sheet_privacy">Baca kebijakan privasi</string>
+    <string name="sheet_agree">Setuju dan baca</string>
+    <string name="sheet_look_title">Cek dulu yang kamu salin</string>
+    <string name="sheet_look_text">Ini tidak seperti pengumuman. Kalau isinya kata sandi atau hal pribadi, jangan dikirim.</string>
+    <string name="sheet_read_anyway">Tetap baca</string>
+    <string name="sheet_opening">Membuka pesan</string>
+    <string name="sheet_reading">Membaca pesan</string>
+    <string name="sheet_reading_picture">Membaca gambar</string>
+    <string name="sheet_still_reading">Sebentar, masih dibaca.</string>
+    <string name="sheet_takes_long">Ini lebih lama dari biasanya. Tunggu sebentar lagi, atau tulis sendiri jadwalnya.</string>
+
+    <!-- Nothing to read, or nothing found. -->
+    <string name="sheet_nothing_title">Belum ada pesan</string>
+    <string name="sheet_nothing_text">Salin dulu pesannya di chat, lalu tempel di Sevendy. Kamu juga bisa memilih fotonya.</string>
+    <string name="sheet_picture_copied_title">Yang kamu salin itu gambar</string>
+    <string name="sheet_picture_copied_text">Gambar tidak bisa ditempel. Pilih fotonya dari galeri, atau bagikan ke Sevendy dari chat.</string>
+    <string name="sheet_unreadable_title">Gambarnya tidak bisa dibuka</string>
+    <string name="sheet_unreadable_text">Coba pilih fotonya sekali lagi, atau tulis sendiri jadwalnya.</string>
+    <string name="sheet_long_picture_title">Gambarnya terlalu panjang</string>
+    <string name="sheet_long_picture_text">Tulisannya jadi terlalu kecil untuk dibaca. Potong dulu sampai tinggal pengumumannya, lalu pilih lagi.</string>
+    <string name="sheet_pick_photo">Pilih foto</string>
+    <string name="sheet_none_title">Tidak ada jadwal di pesan ini</string>
+    <string name="sheet_none_picture_title">Tidak ada jadwal di gambar ini</string>
+    <string name="sheet_none_text">Claude tidak menemukan kegiatan atau tugas di sini. Kalau ada yang terlewat, tulis sendiri jadwalnya.</string>
+    <string name="sheet_already_text">Pesan ini sudah pernah kamu simpan.</string>
+    <string name="sheet_read_again">Baca lagi</string>
+
+    <!-- Reading failed. -->
+    <string name="sheet_retry">Coba lagi</string>
+    <string name="sheet_read">Baca</string>
+    <!-- Below the text of an error: "Kode P-RUSAK 3F9A2C". A tap copies it. -->
+    <string name="sheet_code">Kode %1$s</string>
+    <string name="sheet_copy_code">Salin kode</string>
+    <string name="sheet_code_copied">Kodenya disalin</string>
+    <string name="sheet_offline_title">Tidak tersambung</string>
+    <string name="sheet_offline_text">Cek internetmu. Di Wi-Fi kampus, cek juga apakah sudah login.</string>
+    <string name="sheet_slow_title">Terlalu lama</string>
+    <string name="sheet_slow_text">Membacanya terlalu lama, jadi dihentikan. Coba sekali lagi.</string>
+    <string name="sheet_busy_title">Server sedang ramai</string>
+    <string name="sheet_busy_text">Tunggu sebentar, lalu coba lagi.</string>
+    <string name="sheet_busy_seconds_text">Coba lagi dalam %1$s detik.</string>
+    <string name="sheet_busy_minutes_text">Coba lagi dalam %1$s.</string>
+    <string name="sheet_quota_title">Jatah hari ini habis</string>
+    <string name="sheet_quota_text">Besok bisa membaca pesan lagi. Hari ini, jadwal masih bisa ditulis sendiri.</string>
+    <string name="sheet_not_read_title">Pesannya tidak bisa dibaca</string>
+    <string name="sheet_not_read_text">Tulis sendiri jadwalnya. Pesannya tetap terlihat saat kamu menulis.</string>
+    <string name="sheet_picture_not_read_title">Gambarnya tidak bisa dibaca</string>
+    <string name="sheet_picture_not_read_text">Coba foto yang lebih jelas, atau tulis sendiri jadwalnya.</string>
+    <string name="sheet_too_long_title">Pesannya terlalu panjang</string>
+    <string name="sheet_too_long_text">Isinya terlalu banyak untuk sekali baca. Hapus bagian yang tidak perlu di bawah ini.</string>
+    <!-- On the button, until it is short enough. -->
+    <string name="sheet_too_much">Masih kelebihan %1$s karakter</string>
+    <string name="sheet_shorten">Ketuk untuk memendekkan pesannya</string>
+    <string name="sheet_too_much_picture_title">Jadwal di gambar ini terlalu banyak</string>
+    <string name="sheet_too_much_picture_text">Potong dulu sampai tinggal bagian kelasmu, lalu pilih lagi.</string>
+    <string name="sheet_broken_title">Sevendy gagal membacanya</string>
+    <string name="sheet_broken_text">Salahnya di aplikasi atau server, bukan di pesanmu. Coba lagi. Kalau tetap begini, ketuk kodenya untuk menyalin, lalu kirim ke kami. Kontaknya ada di Pengaturan, bagian Kebijakan privasi.</string>
+
+    <!-- What was found. -->
+    <string name="sheet_outdated">Ada jadwal yang berubah barusan. Cek lagi sebelum disimpan.</string>
+    <string name="sheet_full">Belum tersimpan. Ruang penyimpanan ponselmu penuh, jadi kosongkan sedikit lalu coba lagi.</string>
+    <string name="sheet_full_at_undo">Belum diurungkan. Ruang penyimpanan ponselmu penuh, jadi kosongkan sedikit lalu coba lagi.</string>
+    <string name="sheet_example">Contoh. Tidak dikirim dan tidak disimpan.</string>
+    <string name="sheet_tap_to_change">Ketuk jadwalnya kalau ada yang perlu diubah.</string>
+    <string name="sheet_sent">Pesannya dikirim</string>
+    <string name="sheet_sent_at_night">Dikirim lewat tengah malam. Dihitung dari hari apa?</string>
+    <string name="sheet_after_midnight">Sudah lewat tengah malam. Dihitung dari hari apa?</string>
+    <string name="sheet_sent_today">Hari ini</string>
+    <string name="sheet_sent_yesterday">Kemarin</string>
+    <string name="sheet_other_day">Tanggal lain</string>
+    <string name="sheet_unknown_hour">Belum tahu</string>
+    <string name="sheet_pick_entry">Pilih jadwalnya</string>
+    <string name="sheet_other_entry">Pilih jadwal lain</string>
+    <string name="sheet_no_entry">Bukan salah satunya</string>
+    <string name="sheet_all_entries">Semuanya</string>
+    <string name="sheet_which_entry">Jadwal yang mana?</string>
+    <string name="sheet_entry">%1$s, %2$s</string>
+    <string name="sheet_take_in">Simpan juga</string>
+    <string name="sheet_leave_out">Jangan simpan ini</string>
+    <string name="sheet_day_unknown">Harinya belum pasti</string>
+    <string name="sheet_which_hour">Jamnya %1$s atau %2$s?</string>
+    <string name="sheet_hour_reason">Jam lamanya tidak ada di jadwalmu, jadi jam barunya tidak bisa dihitung.</string>
+    <string name="sheet_apply">Terapkan</string>
+
+    <!-- What is worth knowing about one entry. -->
+    <string name="sheet_left_out">Tidak disimpan</string>
+    <string name="sheet_over">Sudah lewat</string>
+    <string name="sheet_over_left_out">Sudah lewat, tidak disimpan</string>
+    <string name="sheet_known">Sudah ada di jadwalmu</string>
+    <string name="sheet_not_found">Yang lama tidak ada di jadwalmu, jadi ini dicatat sebagai jadwal baru</string>
+    <string name="sheet_not_there">Tidak ada di jadwalmu, jadi tidak ada yang ditandai batal</string>
+    <string name="sheet_new_parts">Yang baru: %1$s</string>
+    <string name="sheet_clash">Bentrok dengan %1$s, %2$s</string>
+    <string name="sheet_clash_maybe">Mungkin bentrok dengan %1$s, %2$s</string>
+    <!-- Only for screen readers, before a class that is struck through because it moves. -->
+    <string name="sheet_before">Jadwal lama: %1$s</string>
+    <string name="sheet_from_day">Mulai %1$s</string>
+    <!-- One class next to a change that counts from then on: "mulai sekarang jam 10, minggu depan masih jam 8". -->
+    <string name="sheet_stays">Tetap seperti sekarang</string>
+    <string name="sheet_cancelled_for_good">Batal, %1$s</string>
+    <string name="sheet_check">Cek lagi %1$snya</string>
+    <string name="sheet_field_title">judul</string>
+    <string name="sheet_field_date">hari</string>
+    <string name="sheet_field_time">jam</string>
+    <string name="sheet_field_place">tempat</string>
+    <string name="sheet_field_bring">barang bawaan</string>
+
+    <!-- The weeks in which the classes are held. -->
+    <string name="sheet_term">Masa kuliah</string>
+    <string name="sheet_change_term_named">Ubah masa kuliah</string>
+    <!-- Below the days that Sevendy counted itself, because no timetable says them. -->
+    <string name="sheet_term_guessed">Ini masih perkiraan. Ketuk Ubah kalau tanggal kuliahmu beda.</string>
+    <!-- When a whole timetable comes in while there are classes already. -->
+    <string name="sheet_which_term">Untuk semester yang mana?</string>
+    <string name="sheet_old_classes">Kelas yang sekarang berjalan sampai %1$s.</string>
+    <string name="sheet_this_term">Semester ini</string>
+    <string name="sheet_new_term">Semester baru</string>
+    <string name="sheet_first_day">Hari pertama kuliah</string>
+
+    <!-- After saving. -->
+    <string name="sheet_saved_classes">%1$d kelas mingguan</string>
+    <string name="sheet_saved_weekly">%1$d jadwal mingguan</string>
+    <string name="sheet_first_reminder">Diingatkan pertama kali %1$s, %2$s.</string>
+    <string name="sheet_no_reminder">Tidak akan diingatkan, waktunya terlalu dekat.</string>
+    <string name="sheet_reminders_off">Kamu belum akan diingatkan, karena notifikasi Sevendy mati.</string>
+    <string name="sheet_turn_on">Nyalakan pengingat</string>
+    <string name="sheet_done">Selesai</string>
+</resources>

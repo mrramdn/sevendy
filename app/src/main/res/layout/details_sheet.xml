@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- The head scrolls too, or with large text there would be no room left for the rest. -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <io.github.mrramdn.sevendy.details.DetailsHead
+                android:id="@+id/details_head"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <LinearLayout
+                android:id="@+id/details_presence_part"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="@dimen/side"
+                android:paddingTop="16dp"
+                android:paddingEnd="@dimen/side"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp"
+                    android:paddingStart="4dp"
+                    android:paddingEnd="4dp"
+                    android:text="@string/course_presence"
+                    android:textAppearance="@style/Text.Sevendy.Small.Quiet" />
+
+                <io.github.mrramdn.sevendy.ui.ChoiceGroup
+                    android:id="@+id/details_presence"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/details_priority_part"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="@dimen/side"
+                android:paddingTop="16dp"
+                android:paddingEnd="@dimen/side"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp"
+                    android:paddingStart="4dp"
+                    android:paddingEnd="4dp"
+                    android:text="@string/priority"
+                    android:textAppearance="@style/Text.Sevendy.Small.Quiet" />
+
+                <io.github.mrramdn.sevendy.ui.PriorityGroup
+                    android:id="@+id/details_priority"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/details_rows"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:divider="@drawable/line"
+                android:dividerPadding="@dimen/text_side"
+                android:orientation="vertical"
+                android:paddingTop="6dp" />
+
+            <LinearLayout
+                android:id="@+id/details_messages"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:divider="@drawable/gap_8"
+                android:orientation="vertical"
+                android:paddingStart="@dimen/side"
+                android:paddingEnd="@dimen/side"
+                android:paddingBottom="20dp"
+                android:showDividers="middle" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- What goes on below the buttons fades away, as on the main screen. -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="20dp"
+        android:layout_marginTop="-20dp"
+        android:background="@drawable/details_fade" />
+
+    <io.github.mrramdn.sevendy.ui.ButtonRow
+        android:id="@+id/details_buttons"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/side"
+        android:paddingEnd="@dimen/side"
+        android:paddingBottom="12dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/details_action"
+            style="@style/Widget.Sevendy.Button.Quiet"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/details_change"
+            style="@style/Widget.Sevendy.Button"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/change" />
+    </io.github.mrramdn.sevendy.ui.ButtonRow>
+</LinearLayout>

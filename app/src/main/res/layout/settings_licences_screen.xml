@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/licences_screen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <io.github.mrramdn.sevendy.ui.TopBar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/settings_licences" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="24dp">
+
+            <TextView
+                style="@style/Widget.Settings.Paragraph"
+                android:text="@string/licences_intro" />
+
+            <LinearLayout style="@style/Widget.Settings.Group">
+
+                <io.github.mrramdn.sevendy.ui.OptionRow
+                    android:id="@+id/licences_font"
+                    style="@style/Widget.Settings.Row"
+                    android:text="@string/settings_font"
+                    app:end="arrow"
+                    app:note="@string/settings_font_note" />
+
+                <io.github.mrramdn.sevendy.ui.OptionRow
+                    android:id="@+id/licences_androidx"
+                    style="@style/Widget.Settings.Row"
+                    android:text="@string/settings_androidx"
+                    app:end="arrow"
+                    app:note="@string/settings_androidx_note" />
+
+                <io.github.mrramdn.sevendy.ui.OptionRow
+                    android:id="@+id/licences_material"
+                    style="@style/Widget.Settings.Row"
+                    android:text="@string/settings_material"
+                    app:end="arrow"
+                    app:note="@string/settings_material_note" />
+
+                <io.github.mrramdn.sevendy.ui.OptionRow
+                    android:id="@+id/licences_kotlin"
+                    style="@style/Widget.Settings.Row"
+                    android:text="@string/settings_kotlin"
+                    app:end="arrow"
+                    app:note="@string/settings_kotlin_note" />
+
+                <io.github.mrramdn.sevendy.ui.OptionRow
+                    android:id="@+id/licences_apache"
+                    style="@style/Widget.Settings.Row"
+                    android:text="@string/settings_apache"
+                    app:end="arrow"
+                    app:note="@string/settings_apache_note" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/Widget.Settings.Heading"
+                android:text="@string/licences_ofl_title" />
+
+            <TextView
+                android:id="@+id/licences_ofl"
+                style="@style/Widget.Settings.Paragraph"
+                android:textAppearance="@style/Text.Sevendy.Small.Quiet" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

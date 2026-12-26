@@ -1,0 +1,25 @@
+{
+  "text": "Guys, kelas pengganti Basis Data besok jam 1 siang sampai 14.40 di Ruang 401 ya. Jangan lupa bawa laptop.",
+  "reply": {
+    "items": [
+      {
+        "action": "new",
+        "kind": "class",
+        "title": "Kelas pengganti Basis Data",
+        "course": "Basis Data",
+        "date": { "relative": "tomorrow" },
+        "start_time": "13:00",
+        "end_time": "14:40",
+        "place": "Ruang 401",
+        "bring": ["laptop"],
+        "quotes": {
+          "title": "kelas pengganti Basis Data",
+          "date": "besok",
+          "time": "jam 1 siang sampai 14.40",
+          "place": "Ruang 401",
+          "bring": "laptop"
+        }
+      }
+    ]
+  }
+}

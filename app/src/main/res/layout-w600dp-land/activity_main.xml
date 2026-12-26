@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A phone on its side is wide and low, so what stands above and below the agenda stands beside it here. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/screen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:baselineAligned="false"
+    android:orientation="horizontal">
+
+    <LinearLayout
+        android:layout_width="320dp"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/text_side"
+            android:paddingEnd="4dp">
+
+            <ImageView
+                android:id="@+id/mark"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_marginEnd="10dp"
+                android:importantForAccessibility="no"
+                android:src="@mipmap/ic_launcher"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/title"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:accessibilityHeading="true"
+                android:accessibilityLiveRegion="polite"
+                android:gravity="center_vertical"
+                android:maxLines="1"
+                android:textAppearance="@style/Text.Sevendy.Title.Main"
+                app:autoSizeMaxTextSize="26sp"
+                app:autoSizeMinTextSize="16sp"
+                app:autoSizeTextType="uniform"
+                tools:text="Januari" />
+
+            <ImageButton
+                android:id="@+id/previous"
+                style="@style/Widget.Sevendy.Icon"
+                android:src="@drawable/ic_previous"
+                android:visibility="gone"
+                tools:ignore="ContentDescription" />
+
+            <ImageButton
+                android:id="@+id/next"
+                style="@style/Widget.Sevendy.Icon"
+                android:src="@drawable/ic_forward"
+                android:visibility="gone"
+                tools:ignore="ContentDescription" />
+
+            <ImageButton
+                android:id="@+id/more"
+                style="@style/Widget.Sevendy.Icon"
+                android:contentDescription="@string/more"
+                android:src="@drawable/ic_more" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/ranges"
+            style="@style/Widget.Sevendy.Choices"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/side"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/range_days"
+                style="@style/Widget.Sevendy.Button.Segment"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/touch"
+                android:layout_weight="1"
+                android:text="@string/range_days" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/range_week"
+                style="@style/Widget.Sevendy.Button.Segment"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/touch"
+                android:layout_weight="1"
+                android:text="@string/range_week" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/range_month"
+                style="@style/Widget.Sevendy.Button.Segment"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/touch"
+                android:layout_weight="1"
+                android:text="@string/range_month" />
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <io.github.mrramdn.sevendy.ui.ButtonRow
+            android:id="@+id/actions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="@dimen/side"
+            android:paddingTop="8dp"
+            android:paddingEnd="0dp"
+            android:paddingBottom="4dp"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/write"
+                style="@style/Widget.Sevendy.Button.Quiet"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                tools:text="@string/add_entry" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/paste"
+                style="@style/Widget.Sevendy.Button"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/paste_message" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/write_note"
+                style="@style/Widget.Sevendy.Button"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/write_note"
+                android:visibility="gone" />
+        </io.github.mrramdn.sevendy.ui.ButtonRow>
+
+        <io.github.mrramdn.sevendy.main.PlaceBar
+            android:id="@+id/places"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/touch"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="0dp"
+            android:layout_marginBottom="4dp"
+            android:visibility="gone"
+            tools:visibility="visible" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+
+        <androidx.fragment.app.FragmentContainerView
+            android:id="@+id/content"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:layout_gravity="bottom"
+            android:background="@drawable/fade" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/back_to_now"
+            style="@style/Widget.Sevendy.Button.Floating"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="8dp"
+            android:visibility="gone"
+            tools:text="@string/back_to_this_week" />
+
+        <View
+            android:id="@+id/bottom"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_gravity="bottom" />
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- values-v31 has the corners that the phone gives to all its widgets. -->
+    <dimen name="widget_corner">24dp</dimen>
+    <dimen name="widget_inner_corner">16dp</dimen>
+
+    <!-- At the sides of the text in a block, and the size of its letters: the hour and the title, and the rest. -->
+    <dimen name="widget_side">12dp</dimen>
+    <dimen name="widget_above">7dp</dimen>
+    <dimen name="widget_strong">16sp</dimen>
+    <dimen name="widget_text">14sp</dimen>
+    <!-- The column with the day of a task. -->
+    <dimen name="widget_day">54sp</dimen>
+    <!-- The title in "Berikutnya". -->
+    <dimen name="widget_large">20sp</dimen>
+
+    <!-- The minHeight of two cells. values-v31 has the one that Google counts with today. Before that a home screen
+         works out the cells with it, and would take three or four. -->
+    <dimen name="widget_two_cells">110dp</dimen>
+</resources>

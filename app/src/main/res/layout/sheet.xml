@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The head and the buttons stay in sight. Only what is between them scrolls, and only when it has to. -->
+<io.github.mrramdn.sevendy.sheet.SheetLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/sheet"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:minHeight="70dp"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/text_side"
+        android:paddingTop="14dp"
+        android:paddingEnd="6dp"
+        android:paddingBottom="8dp">
+
+        <!-- Says itself what the sheet shows now, for whoever cannot see it change. -->
+        <TextView
+            android:id="@+id/sheet_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:accessibilityHeading="true"
+            android:accessibilityLiveRegion="polite"
+            android:breakStrategy="balanced"
+            android:textAppearance="@style/Text.Sevendy.Title"
+            tools:text="Ada 2 jadwal" />
+
+        <ImageButton
+            android:id="@+id/sheet_close"
+            style="@style/Widget.Sevendy.Icon"
+            android:contentDescription="@string/close"
+            android:src="@drawable/ic_close" />
+    </LinearLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/sheet_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fadingEdgeLength="20dp"
+        android:requiresFadingEdge="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <include layout="@layout/sheet_reading" />
+
+            <TextView
+                android:id="@+id/sheet_remark"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:accessibilityLiveRegion="polite"
+                android:paddingStart="@dimen/text_side"
+                android:paddingEnd="@dimen/text_side"
+                android:paddingBottom="12dp"
+                android:textAppearance="@style/Text.Sevendy.Strong"
+                android:visibility="gone"
+                tools:text="@string/sheet_outdated" />
+
+            <include layout="@layout/sheet_message" />
+
+            <include layout="@layout/sheet_consent" />
+
+            <include layout="@layout/sheet_notice" />
+
+            <include layout="@layout/sheet_result" />
+
+            <include layout="@layout/sheet_saved" />
+
+            <LinearLayout
+                android:id="@+id/sheet_caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/side"
+                android:layout_marginEnd="@dimen/side"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/tray"
+                android:orientation="vertical"
+                android:paddingTop="13dp"
+                android:paddingBottom="6dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:text="@string/sheet_caption"
+                    android:textAppearance="@style/Text.Sevendy" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/sheet_caption_read"
+                    style="@style/Widget.Sevendy.Button.Text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:text="@string/sheet_read_caption" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <LinearLayout
+        android:id="@+id/sheet_term"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/text_side"
+        android:paddingTop="6dp"
+        android:paddingEnd="8dp"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/sheet_term"
+                android:textAppearance="@style/Text.Sevendy.Small.Quiet" />
+
+            <TextView
+                android:id="@+id/sheet_term_period"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/Text.Sevendy.Strong"
+                tools:text="4 Januari sampai 25 April 2027" />
+
+            <TextView
+                android:id="@+id/sheet_term_guessed"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/sheet_term_guessed"
+                android:textAppearance="@style/Text.Sevendy.Small" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/sheet_term_change"
+            style="@style/Widget.Sevendy.Button.Text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/sheet_change_term_named"
+            android:text="@string/change" />
+    </LinearLayout>
+
+    <io.github.mrramdn.sevendy.ui.ButtonRow
+        android:id="@+id/sheet_buttons"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/side"
+        android:paddingTop="10dp"
+        android:paddingEnd="@dimen/side"
+        android:paddingBottom="12dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/sheet_second"
+            style="@style/Widget.Sevendy.Button.Quiet"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            tools:text="@string/write_yourself" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/sheet_main"
+            style="@style/Widget.Sevendy.Button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            tools:text="@string/sheet_retry" />
+    </io.github.mrramdn.sevendy.ui.ButtonRow>
+</io.github.mrramdn.sevendy.sheet.SheetLayout>

@@ -1,0 +1,23 @@
+# Gradle and Android Studio
+.gradle/
+.kotlin/
+.idea/
+*.iml
+build/
+local.properties
+/app/release/
+
+# Signing keys and secrets
+*.jks
+*.keystore
+*.p12
+.env
+
+# Private notes and old files
+.laci.md
+_archive/
+
+# Server: the binary and the usage counts
+/server/server
+/server/server.exe
+/server/data/

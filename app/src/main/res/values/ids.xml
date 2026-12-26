@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="place_home" type="id" />
+    <item name="place_agenda" type="id" />
+    <item name="place_tasks" type="id" />
+    <item name="place_notes" type="id" />
+</resources>

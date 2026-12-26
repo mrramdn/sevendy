@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/sheet_notice"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingBottom="12dp"
+    android:visibility="gone"
+    tools:visibility="visible">
+
+    <io.github.mrramdn.sevendy.sheet.BlockList
+        android:id="@+id/sheet_notice_blocks"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/sheet_notice_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/text_side"
+        android:paddingEnd="@dimen/text_side"
+        android:textAppearance="@style/Text.Sevendy.SheetNote"
+        tools:text="@string/sheet_offline_text" />
+
+    <TextView
+        android:id="@+id/sheet_notice_code"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackground"
+        android:gravity="center_vertical"
+        android:minHeight="@dimen/touch"
+        android:paddingStart="@dimen/text_side"
+        android:paddingEnd="@dimen/text_side"
+        android:textAppearance="@style/Text.Sevendy.Small.Quiet"
+        tools:text="Kode P-SAMBUNG 10.32" />
+
+    <!-- The label stands above the field, because with large text it needs more than one line. -->
+    <LinearLayout
+        android:id="@+id/sheet_shorten"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:labelFor="@+id/sheet_shorten_text"
+            android:paddingStart="@dimen/text_side"
+            android:paddingEnd="@dimen/text_side"
+            android:paddingBottom="6dp"
+            android:text="@string/sheet_shorten"
+            android:textAppearance="@style/Text.Sevendy.Strong" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.Sevendy.Field"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/side"
+            android:layout_marginEnd="@dimen/side"
+            app:hintEnabled="false">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/sheet_shorten_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="top"
+                android:inputType="textMultiLine|textCapSentences"
+                android:paddingTop="14dp"
+                android:textAppearance="@style/Text.Sevendy.Message"
+                app:lineHeight="24sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_timetable"
+        android:title="@string/set_timetable" />
+    <item
+        android:id="@+id/menu_widgets"
+        android:title="@string/widget_page" />
+    <item
+        android:id="@+id/menu_settings"
+        android:title="@string/settings" />
+</menu>

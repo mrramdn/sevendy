@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/form_screen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <io.github.mrramdn.sevendy.ui.TopBar
+        android:id="@+id/form_top"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clipToPadding="false"
+                android:divider="@drawable/form_gap"
+                android:orientation="vertical"
+                android:paddingStart="@dimen/side"
+                android:paddingTop="4dp"
+                android:paddingEnd="@dimen/side"
+                android:paddingBottom="24dp"
+                android:showDividers="middle">
+
+                <TextView
+                    android:id="@+id/form_notice"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="4dp"
+                    android:paddingEnd="4dp"
+                    android:textAppearance="@style/Text.Sevendy"
+                    tools:text="“Basis Data” tersimpan" />
+
+                <LinearLayout
+                    android:id="@+id/form_message_tray"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/tray"
+                    android:orientation="vertical"
+                    android:paddingTop="13dp"
+                    android:paddingBottom="14dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="4dp"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:text="@string/form_message"
+                        android:textAppearance="@style/Text.Sevendy.Small.Strong"
+                        android:textColor="?android:attr/textColorSecondary" />
+
+                    <io.github.mrramdn.sevendy.ui.MessageView
+                        android:id="@+id/form_message"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:paddingStart="13dp"
+                        android:paddingEnd="13dp"
+                        android:textAppearance="@style/Text.Sevendy.Message" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/form_message_toggle"
+                        style="@style/Widget.Sevendy.Button.Text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginBottom="-8dp"
+                        android:visibility="gone"
+                        tools:text="@string/show_all" />
+                </LinearLayout>
+
+                <io.github.mrramdn.sevendy.ui.SideBySide
+                    android:id="@+id/form_agenda"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:layout_weight="1"
+                        android:paddingStart="4dp"
+                        android:paddingEnd="4dp"
+                        android:text="@string/form_agenda"
+                        android:textAppearance="@style/Text.Sevendy.Quiet" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/form_open_agenda"
+                        style="@style/Widget.Sevendy.Button.Text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:gravity="start|center_vertical"
+                        android:paddingStart="4dp"
+                        android:paddingEnd="4dp"
+                        android:text="@string/open_agenda" />
+                </io.github.mrramdn.sevendy.ui.SideBySide>
+
+                <io.github.mrramdn.sevendy.ui.ChoiceGroup
+                    android:id="@+id/form_session"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    android:id="@+id/form_session_note"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:accessibilityLiveRegion="polite"
+                    android:paddingStart="4dp"
+                    android:paddingEnd="4dp"
+                    android:paddingBottom="4dp"
+                    android:textAppearance="@style/Text.Sevendy.Quiet"
+                    tools:text="Kelas Senin yang lain tidak berubah." />
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/form_kinds"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="@string/form_kind"
+                    app:chipSpacingHorizontal="6dp"
+                    app:chipSpacingVertical="0dp"
+                    app:selectionRequired="true"
+                    app:singleSelection="true">
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/form_kind_event"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checkable="true"
+                        android:text="@string/form_kind_event" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/form_kind_class"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checkable="true"
+                        android:text="@string/form_kind_class" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/form_kind_exam"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checkable="true"
+                        android:text="@string/form_kind_exam" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/form_kind_deadline"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checkable="true"
+                        android:text="@string/form_kind_deadline" />
+                </com.google.android.material.chip.ChipGroup>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/form_title"
+                    style="@style/Widget.Sevendy.Field.Form"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/form_title">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/form_title_input"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:imeOptions="actionNext"
+                        android:inputType="textCapSentences"
+                        android:maxLength="@integer/form_longest_name" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/form_course"
+                    style="@style/Widget.Sevendy.Field.Form"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/form_course"
+                    android:visibility="gone"
+                    app:placeholderText="@string/form_optional">
+
+                    <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                        android:id="@+id/form_course_input"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:completionThreshold="1"
+                        android:imeOptions="actionNext"
+                        android:inputType="textCapWords"
+                        android:maxLength="@integer/form_longest_name" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <io.github.mrramdn.sevendy.form.PickField
+                    android:id="@+id/form_date"
+                    style="@style/Widget.Sevendy.Field.Form"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/form_date"
+                    app:placeholderText="@string/pick_day" />
+
+                <TextView
+                    android:id="@+id/form_weekdays_label"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="4dp"
+                    android:paddingTop="4dp"
+                    android:paddingEnd="4dp"
+                    android:text="@string/form_weekdays"
+                    android:textAppearance="@style/Text.Sevendy.Small.Quiet"
+                    android:visibility="gone" />
+
+                <io.github.mrramdn.sevendy.form.WeekdayPicker
+                    android:id="@+id/form_weekdays"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/form_weekdays_mistake"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="-6dp"
+                    android:accessibilityLiveRegion="polite"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:text="@string/form_no_weekday"
+                    android:textAppearance="@style/Text.Sevendy.Small.Strong"
+                    android:textColor="@color/danger"
+                    android:visibility="gone" />
+
+                <io.github.mrramdn.sevendy.ui.SideBySide
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:divider="@drawable/form_gap">
+
+                    <io.github.mrramdn.sevendy.form.PickField
+                        android:id="@+id/form_start"
+                        style="@style/Widget.Sevendy.Field.Form"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:hint="@string/form_start" />
+
+                    <io.github.mrramdn.sevendy.form.PickField
+                        android:id="@+id/form_end"
+                        style="@style/Widget.Sevendy.Field.Form"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:hint="@string/form_end"
+                        app:placeholderText="@string/form_optional" />
+                </io.github.mrramdn.sevendy.ui.SideBySide>
+
+                <TextView
+                    android:id="@+id/form_time_notes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:accessibilityLiveRegion="polite"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:textAppearance="@style/Text.Sevendy"
+                    android:visibility="gone"
+                    tools:text="Bentrok dengan Statistika, 09.20." />
+
+                <TextView
+                    android:id="@+id/form_priority_label"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="4dp"
+                    android:paddingTop="6dp"
+                    android:paddingEnd="4dp"
+                    android:text="@string/priority"
+                    android:textAppearance="@style/Text.Sevendy.Small.Quiet"
+                    android:visibility="gone" />
+
+                <io.github.mrramdn.sevendy.ui.PriorityGroup
+                    android:id="@+id/form_priority"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/form_reminders"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:accessibilityLiveRegion="polite"
+                    android:paddingStart="4dp"
+                    android:paddingEnd="4dp"
+                    android:paddingBottom="4dp"
+                    android:textAppearance="@style/Text.Sevendy.Quiet"
+                    android:visibility="gone"
+                    tools:text="Pengingat: Kamis 19.00 dan Jumat 19.59" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/form_place"
+                    style="@style/Widget.Sevendy.Field.Form"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/form_place"
+                    app:placeholderText="@string/form_optional">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/form_place_input"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:imeOptions="actionDone"
+                        android:inputType="textCapWords"
+                        android:maxLength="@integer/form_longest_name" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <TextView
+                    android:id="@+id/form_colors_label"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="4dp"
+                    android:paddingTop="6dp"
+                    android:paddingEnd="4dp"
+                    android:text="@string/form_color"
+                    android:textAppearance="@style/Text.Sevendy.Small.Quiet"
+                    android:visibility="gone" />
+
+                <io.github.mrramdn.sevendy.form.ColorPicker
+                    android:id="@+id/form_colors"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/form_colors_side"
+                    android:layout_marginEnd="@dimen/form_colors_side"
+                    android:visibility="gone" />
+
+                <!-- As wide as the screen, because the row has its own space at the sides. -->
+                <io.github.mrramdn.sevendy.ui.OptionRow
+                    android:id="@+id/form_weekly"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="-16dp"
+                    android:layout_marginTop="-6dp"
+                    android:layout_marginEnd="-16dp"
+                    android:layout_marginBottom="-16dp"
+                    android:text="@string/form_weekly"
+                    app:end="toggle" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/form_more"
+                    style="@style/Widget.Sevendy.Button.Text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="-8dp"
+                    android:gravity="start|center_vertical"
+                    android:text="@string/form_more" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/form_bring"
+                    style="@style/Widget.Sevendy.Field.Form"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/form_bring"
+                    android:visibility="gone"
+                    app:placeholderText="@string/form_commas">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/form_bring_input"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:imeOptions="actionNext"
+                        android:inputType="text"
+                        android:maxLength="@integer/form_longest_text" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/form_link"
+                    style="@style/Widget.Sevendy.Field.Form"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/form_link"
+                    android:visibility="gone"
+                    app:placeholderText="@string/form_optional">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/form_link_input"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:imeOptions="actionNext"
+                        android:inputType="textUri"
+                        android:maxLength="@integer/form_longest_text" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/form_note"
+                    style="@style/Widget.Sevendy.Field.Form"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/form_note"
+                    android:visibility="gone"
+                    app:placeholderText="@string/form_optional">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/form_note_input"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="textCapSentences|textMultiLine"
+                        android:maxLength="@integer/form_longest_text" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/form_delete"
+                    style="@style/Widget.Sevendy.Button.Text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="-8dp"
+                    android:textColor="@color/danger"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <!-- What goes on below the buttons fades away instead of being cut off. -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:layout_gravity="bottom"
+            android:background="@drawable/fade" />
+    </FrameLayout>
+
+    <io.github.mrramdn.sevendy.ui.ButtonRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/side"
+        android:paddingTop="8dp"
+        android:paddingEnd="@dimen/side"
+        android:paddingBottom="12dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/form_save_and_more"
+            style="@style/Widget.Sevendy.Button.Quiet"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/form_save_and_more" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/form_save"
+            style="@style/Widget.Sevendy.Button"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1.35"
+            android:text="@string/save" />
+    </io.github.mrramdn.sevendy.ui.ButtonRow>
+</LinearLayout>

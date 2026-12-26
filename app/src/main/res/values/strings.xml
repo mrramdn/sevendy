@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sevendy</string>
+    <string name="evening_channel">Pengingat malam sebelumnya</string>
+    <string name="same_day_channel">Pengingat di hari yang sama</string>
+    <string name="mark_done">Tandai selesai</string>
+    <string name="locked_title">Ada pengingat jadwal</string>
+    <string name="locked_text">Buka kunci untuk melihat isinya.</string>
+    <string name="test_title">Contoh pengingat</string>
+    <string name="test_text">Pengingat jadwalmu akan muncul seperti ini.</string>
+
+    <!-- Used in more than one place. -->
+    <string name="save">Simpan</string>
+    <string name="saved">Tersimpan</string>
+    <string name="saved_named">“%1$s” tersimpan</string>
+    <string name="undo">Urungkan</string>
+    <string name="cannot_undo">Tidak bisa diurungkan lagi, sudah ada perubahan lain.</string>
+    <string name="changed_elsewhere">Jadwal ini baru saja berubah. Coba lagi.</string>
+    <string name="no_room">Belum tersimpan. Ruang penyimpanan ponselmu penuh.</string>
+    <string name="back">Kembali</string>
+    <string name="close">Tutup</string>
+    <string name="change">Ubah</string>
+    <string name="edit_class">Ubah kelas</string>
+    <string name="edit_exam">Ubah ujian</string>
+    <string name="edit_task">Ubah tugas</string>
+    <string name="edit_event">Ubah acara</string>
+    <!-- Only this one, and not a class of every week. -->
+    <string name="delete_class">Hapus kelas ini</string>
+    <string name="delete_exam">Hapus ujian</string>
+    <string name="delete_task">Hapus tugas</string>
+    <string name="delete_event">Hapus acara</string>
+    <string name="deleted">Dihapus</string>
+    <string name="pick">Pilih</string>
+    <string name="pick_day">Pilih tanggal</string>
+    <string name="pick_hour">Pilih jam</string>
+    <string name="show_all">Tampilkan semua</string>
+    <!-- For one session of a class, or for all of them from that day on. -->
+    <string name="only_this_time">Kali ini saja</string>
+    <string name="from_now_on">Seterusnya</string>
+    <string name="consent_title">Boleh pesannya dibaca Claude?</string>
+    <string name="one_kind_off">Ada jenis pengingat Sevendy yang dimatikan di ponselmu, jadi mungkin tidak semuanya muncul.</string>
+    <!-- For a page of the phone, a file picker, a map or a browser that is missing. -->
+    <string name="no_app">Ponsel ini tidak punya aplikasi untuk membukanya.</string>
+    <string name="write_yourself">Tulis sendiri</string>
+    <string name="open_agenda">Lihat jadwal</string>
+    <string name="paste_message">Tempel pesan</string>
+    <string name="timetable">Jadwal kuliah</string>
+    <string name="settings">Pengaturan</string>
+    <string name="mark_done_named">Tandai %1$s selesai</string>
+    <string name="reopen_named">%1$s sudah selesai, ketuk untuk menandai belum selesai</string>
+
+    <!-- The agenda. -->
+    <string name="more">Menu lain</string>
+    <string name="range_days">Hari</string>
+    <string name="range_week">Minggu</string>
+    <string name="range_month">Bulan</string>
+    <string name="previous_week">Minggu sebelumnya</string>
+    <string name="next_week">Minggu berikutnya</string>
+    <string name="back_to_this_week">Kembali ke minggu ini</string>
+    <!-- In a free weekend, when this week is over. -->
+    <string name="to_next_week">Ke minggu depan</string>
+    <string name="previous_month">Bulan sebelumnya</string>
+    <string name="next_month">Bulan berikutnya</string>
+    <string name="back_to_this_month">Kembali ke bulan ini</string>
+    <string name="nothing_planned">Tidak ada jadwal</string>
+    <string name="later">Selanjutnya</string>
+    <string name="later_note">Kelas dan acara mingguan tidak ditulis lagi di sini.</string>
+    <string name="reminders_off">Pengingat belum menyala. Sevendy perlu izin notifikasi untuk mengingatkanmu.</string>
+    <string name="reminders_turn_on">Nyalakan</string>
+    <string name="reminders_leave_off">Biarkan mati</string>
+    <string name="term_over">Jadwal kuliah berakhir %1$s.</string>
+    <string name="new_term">Perbarui jadwal kuliah</string>
+    <string name="finished">Ditandai selesai</string>
+    <string name="reopened">Ditandai belum selesai</string>
+    <string name="entry_gone">Jadwal itu sudah dihapus.</string>
+
+    <!-- As long as the agenda is empty. -->
+    <string name="start_title">Mulai dari jadwal kuliahmu</string>
+    <string name="start_text">Sesudah itu, tempel pengumuman kelas pindah atau batal. Jadwalnya berubah setelah kamu cek dan simpan.</string>
+    <string name="start_picture">Foto atau tangkapan layar jadwal</string>
+    <string name="start_picture_note">Dari galeri, lalu kamu periksa dulu</string>
+    <string name="start_paste_note">Jadwal atau pengumuman dari grup kelas</string>
+    <string name="start_write_note">Nama, hari, jam, ruang</string>
+    <string name="start_example">Lihat contoh hasil bacanya</string>
+</resources>

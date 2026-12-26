@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Tugas": the rows, and below them how many more there are. A row keeps half of the gap on each side of itself. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_ground"
+    android:paddingStart="8dp"
+    android:paddingTop="7dp"
+    android:paddingEnd="8dp"
+    android:paddingBottom="7dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/widget_tasks_rows"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical" />
+
+        <TextView
+            android:id="@+id/widget_tasks_more"
+            style="@style/Text.Widget"
+            android:paddingStart="@dimen/widget_side"
+            android:paddingTop="3dp"
+            android:paddingEnd="@dimen/widget_side"
+            android:paddingBottom="2dp"
+            android:textColor="@color/quiet"
+            tools:text="dan 3 lagi" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/widget_tasks_nothing"
+        style="@style/Text.Widget.Strong"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:maxLines="3"
+        android:padding="8dp"
+        android:text="@string/widget_no_tasks" />
+</FrameLayout>

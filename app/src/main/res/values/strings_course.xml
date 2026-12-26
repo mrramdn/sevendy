@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The page of a course. "Kehadiran" and its two choices are in the details of a class as well. -->
+<resources>
+    <string name="course_presence">Kehadiran</string>
+    <!-- Below the squares, until one of them was tapped. -->
+    <string name="course_presence_note">Ketuk tanggal kalau kamu tidak masuk.</string>
+    <!-- The same before the first class. -->
+    <string name="course_presence_later">Kelas yang sudah mulai bisa ditandai tidak masuk di sini.</string>
+
+    <!-- What is said after a tap on a date. -->
+    <string name="course_said_missed">Ditandai tidak masuk</string>
+    <string name="course_said_attended">Ditandai masuk</string>
+
+    <!-- For a screen reader: what became of a class, after its date. -->
+    <string name="course_attended">masuk</string>
+    <string name="course_missed">tidak masuk</string>
+    <string name="course_cancelled">batal</string>
+    <string name="course_going">sedang berlangsung</string>
+    <string name="course_ahead">belum mulai</string>
+    <!-- "Ketuk dua kali untuk tandai tidak masuk" -->
+    <string name="course_mark_missed">tandai tidak masuk</string>
+    <string name="course_mark_attended">tandai masuk</string>
+</resources>

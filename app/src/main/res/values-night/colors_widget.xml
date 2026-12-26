@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Some colours of course_tint, course_solid and what is written on them, for the previews. -->
+    <color name="widget_preview_ground_1">#1E335A</color>
+    <color name="widget_preview_ink_1">#DCE9FF</color>
+    <color name="widget_preview_ground_2">#82D399</color>
+    <color name="widget_preview_ink_2">#001F0B</color>
+    <color name="widget_preview_ground_3">#0D3F20</color>
+    <color name="widget_preview_ink_3">#D3F1D9</color>
+    <color name="widget_preview_ground_4">#C9ADFD</color>
+    <color name="widget_preview_ink_4">#1C112D</color>
+</resources>

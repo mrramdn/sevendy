@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One class of the week. Many of them take two lines, so there is more space above it than between its lines. -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="6dp"
+    android:breakStrategy="balanced"
+    android:textAppearance="@style/Text.Sevendy.Large"
+    tools:text="Senin 13.20 sampai 15.00, Ruang 401" />

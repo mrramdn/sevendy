@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/timetable_screen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <io.github.mrramdn.sevendy.ui.TopBar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/timetable" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/timetable_list"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingBottom="16dp"
+            android:visibility="gone"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/timetable_empty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="@dimen/text_side"
+            android:paddingTop="12dp"
+            android:paddingEnd="@dimen/text_side"
+            android:text="@string/timetable_empty"
+            android:textAppearance="@style/Text.Sevendy.Quiet"
+            android:visibility="gone" />
+
+        <!-- What goes on below the buttons fades away instead of being cut off. -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:layout_gravity="bottom"
+            android:background="@drawable/fade" />
+    </FrameLayout>
+
+    <io.github.mrramdn.sevendy.ui.ButtonRow
+        android:id="@+id/timetable_actions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/side"
+        android:paddingTop="8dp"
+        android:paddingEnd="@dimen/side"
+        android:paddingBottom="12dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/timetable_second"
+            style="@style/Widget.Sevendy.Button.Quiet"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            tools:text="@string/timetable_sources" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/timetable_main"
+            style="@style/Widget.Sevendy.Button"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1.35"
+            tools:text="@string/timetable_add" />
+    </io.github.mrramdn.sevendy.ui.ButtonRow>
+</LinearLayout>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One task. The words open it, and the check on the right ticks it off. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/widget_task"
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_weight="1"
+    android:paddingTop="1dp"
+    android:paddingBottom="1dp">
+
+    <ImageView
+        android:id="@+id/widget_task_ground"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="fitXY"
+        android:src="@drawable/widget_block" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingEnd="2dp"
+        tools:ignore="RtlSymmetry">
+
+        <LinearLayout
+            android:id="@+id/widget_task_open"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:baselineAligned="false"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/widget_side"
+            tools:ignore="RtlSymmetry">
+
+            <LinearLayout
+                android:id="@+id/widget_task_day"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minWidth="@dimen/widget_day"
+                android:orientation="vertical"
+                android:paddingEnd="8dp"
+                tools:ignore="RtlSymmetry">
+
+                <TextView
+                    android:id="@+id/widget_task_day_name"
+                    style="@style/Text.Widget.Hour"
+                    tools:text="Rab" />
+
+                <TextView
+                    android:id="@+id/widget_task_date"
+                    style="@style/Text.Widget.End"
+                    tools:text="10 Feb" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/widget_task_title"
+                    style="@style/Text.Widget.Strong"
+                    tools:text="Laporan praktikum" />
+
+                <TextView
+                    android:id="@+id/widget_task_details"
+                    style="@style/Text.Widget"
+                    tools:text="Batas 23.59, Jaringan Komputer" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- TaskViews says what it does, because that changes. -->
+        <ImageView
+            android:id="@+id/widget_task_check"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:scaleType="center"
+            android:src="@drawable/check_off"
+            tools:ignore="ContentDescription" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- For a screen that is narrower than 360 dp, see values-w360dp. -->
+    <integer name="form_colors_in_a_row">4</integer>
+    <dimen name="form_colors_side">-8dp</dimen>
+
+    <!-- Above what a message can bring. A field cuts what is longer when the phone is turned. -->
+    <integer name="form_longest_name">200</integer>
+    <integer name="form_longest_text">2000</integer>
+
+    <!-- What the label in a field takes. It grows together with its letters. -->
+    <dimen name="form_label_height">18sp</dimen>
+
+    <!-- The label always stands at the top. The line around the field is form_line, and not the one of Material, which
+         is straight and sticks out of the round corners. -->
+    <style name="Widget.Sevendy.Field.Form">
+        <item name="boxStrokeWidthFocused">0dp</item>
+        <item name="endIconTint">@color/quiet</item>
+        <item name="errorIconDrawable">@null</item>
+        <item name="errorTextAppearance">@style/Text.Sevendy.Small.Strong</item>
+        <item name="expandedHintEnabled">false</item>
+        <item name="materialThemeOverlay">@style/ThemeOverlay.Sevendy.Form</item>
+        <item name="placeholderTextAppearance">@style/Text.Sevendy.Form.Placeholder</item>
+        <item name="placeholderTextColor">@color/quiet</item>
+    </style>
+
+    <style name="ThemeOverlay.Sevendy.Form" parent="">
+        <item name="autoCompleteTextViewStyle">@style/Widget.Sevendy.Input.Suggesting</item>
+        <item name="editTextStyle">@style/Widget.Sevendy.Input</item>
+    </style>
+
+    <!-- What is typed in a field. The space above it comes from makeRoomForLabel. -->
+    <style name="Widget.Sevendy.Input" parent="Widget.Material3.TextInputEditText.FilledBox">
+        <item name="android:foreground">@drawable/form_line</item>
+        <item name="android:minHeight">60dp</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:textAppearance">@style/Text.Sevendy.Value</item>
+        <item name="android:textColor">@color/text</item>
+    </style>
+
+    <style name="Widget.Sevendy.Input.Suggesting" parent="Widget.Material3.AutoCompleteTextView.FilledBox">
+        <item name="android:foreground">@drawable/form_line</item>
+        <item name="android:minHeight">60dp</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:textAppearance">@style/Text.Sevendy.Value</item>
+        <item name="android:textColor">@color/text</item>
+    </style>
+
+    <style name="Text.Sevendy.Form.Placeholder" parent="Text.Sevendy.Value">
+        <item name="android:fontFamily">@font/regular</item>
+        <item name="fontFamily">@font/regular</item>
+    </style>
+
+    <!-- A day of the week. Seven of them fit next to each other, and the letters shrink when they must. -->
+    <style name="Widget.Sevendy.Button.Choice.Weekday">
+        <item name="android:maxLines">1</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingStart">2dp</item>
+        <item name="android:paddingEnd">2dp</item>
+        <item name="autoSizeMaxTextSize">15sp</item>
+        <item name="autoSizeMinTextSize">10sp</item>
+        <item name="autoSizeTextType">uniform</item>
+        <item name="shapeAppearance">@style/Shape.Sevendy.Weekday</item>
+    </style>
+
+    <style name="Shape.Sevendy.Weekday" parent="">
+        <item name="cornerSize">14dp</item>
+    </style>
+
+    <!-- The clock has the letters of the app as well. -->
+    <style name="ThemeOverlay.Sevendy.Clock" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="textAppearanceDisplayLarge">@style/Text.Sevendy.Clock</item>
+        <item name="textAppearanceDisplayMedium">@style/Text.Sevendy.Clock</item>
+    </style>
+
+    <style name="Text.Sevendy.Clock" parent="Text.Sevendy.Hour">
+        <item name="android:textSize">52sp</item>
+        <item name="lineHeight">60sp</item>
+    </style>
+</resources>

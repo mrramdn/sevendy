@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/text_side"
+        android:paddingTop="14dp"
+        android:paddingEnd="6dp"
+        android:paddingBottom="4dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:accessibilityHeading="true"
+            android:text="@string/timetable_breaks"
+            android:textAppearance="@style/Text.Sevendy.Title" />
+
+        <ImageButton
+            android:id="@+id/breaks_close"
+            style="@style/Widget.Sevendy.Icon"
+            android:contentDescription="@string/close"
+            android:src="@drawable/ic_close" />
+    </LinearLayout>
+
+    <!-- Takes what the title and the button leave, so that a long list scrolls between them. -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        tools:ignore="InefficientWeight">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:breakStrategy="balanced"
+                android:paddingStart="@dimen/text_side"
+                android:paddingEnd="@dimen/text_side"
+                android:paddingBottom="8dp"
+                android:text="@string/timetable_breaks_note"
+                android:textAppearance="@style/Text.Sevendy.Quiet" />
+
+            <TextView
+                android:id="@+id/breaks_none"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:minHeight="@dimen/touch"
+                android:paddingStart="@dimen/text_side"
+                android:paddingEnd="@dimen/text_side"
+                android:text="@string/timetable_no_breaks"
+                android:textAppearance="@style/Text.Sevendy.Value"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/breaks_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/breaks_add"
+        style="@style/Widget.Sevendy.Button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/side"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="@dimen/side"
+        android:layout_marginBottom="12dp"
+        android:text="@string/timetable_add_break" />
+</LinearLayout>

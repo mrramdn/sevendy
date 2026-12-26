@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- It takes the focus itself, or the keyboard would open for a note that somebody only wants to read. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/note_screen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:focusableInTouchMode="true"
+    android:orientation="vertical">
+
+    <!-- In the tint of the course, up to the upper edge of the phone. -->
+    <LinearLayout
+        android:id="@+id/note_top"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp">
+
+            <ImageButton
+                android:id="@+id/note_back"
+                style="@style/Widget.Sevendy.Icon"
+                android:contentDescription="@string/back"
+                android:src="@drawable/ic_back" />
+
+            <!-- All of it is one button that changes the course. -->
+            <LinearLayout
+                android:id="@+id/note_course"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="?attr/selectableItemBackground"
+                android:focusable="true"
+                android:minHeight="64dp"
+                android:gravity="center_vertical"
+                android:orientation="vertical"
+                android:paddingStart="4dp"
+                android:paddingTop="8dp"
+                android:paddingEnd="4dp"
+                android:paddingBottom="10dp">
+
+                <TextView
+                    android:id="@+id/note_course_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:drawablePadding="4dp"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:textAppearance="@style/Text.Sevendy.Name"
+                    app:drawableEndCompat="@drawable/ic_down"
+                    tools:text="Statistika" />
+
+                <io.github.mrramdn.sevendy.ui.SideBySide
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:id="@+id/note_day"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textAppearance="@style/Text.Sevendy"
+                        tools:text="Senin 1 Februari" />
+
+                    <TextView
+                        android:id="@+id/note_saved"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:accessibilityLiveRegion="polite"
+                        android:text="@string/saved"
+                        android:textAppearance="@style/Text.Sevendy.Small"
+                        android:visibility="gone"
+                        tools:visibility="visible" />
+                </io.github.mrramdn.sevendy.ui.SideBySide>
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/note_more"
+                style="@style/Widget.Sevendy.Icon"
+                android:contentDescription="@string/more"
+                android:src="@drawable/ic_more" />
+        </LinearLayout>
+
+        <!-- That it could not be saved. It stays there until it could. -->
+        <TextView
+            android:id="@+id/note_problem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityLiveRegion="polite"
+            android:paddingStart="@dimen/text_side"
+            android:paddingEnd="@dimen/text_side"
+            android:paddingBottom="12dp"
+            android:text="@string/no_room"
+            android:textAppearance="@style/Text.Sevendy.Strong"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/note_body"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- What goes on out of sight fades away. The line with the cursor is always kept out of that. -->
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/note_scroll"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fadingEdgeLength="20dp"
+            android:fillViewport="true"
+            android:requiresFadingEdge="vertical">
+
+            <io.github.mrramdn.sevendy.note.NoteField
+                android:id="@+id/note_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:gravity="top"
+                android:hint="@string/note_title"
+                android:imeOptions="flagNoExtractUi"
+                android:importantForAutofill="no"
+                android:inputType="textMultiLine|textCapSentences"
+                android:paddingHorizontal="@dimen/text_side"
+                android:paddingVertical="16dp"
+                android:saveEnabled="false"
+                android:textAppearance="@style/Text.Sevendy.Large"
+                android:textColorHint="@color/quiet"
+                app:lineHeight="26sp" />
+        </androidx.core.widget.NestedScrollView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/note_find"
+            style="@style/Widget.Sevendy.Button.Quiet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/side"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="@dimen/side"
+            android:layout_marginBottom="12dp"
+            android:text="@string/note_find"
+            android:visibility="gone"
+            tools:visibility="visible" />
+    </LinearLayout>
+</LinearLayout>

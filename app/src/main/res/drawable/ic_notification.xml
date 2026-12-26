@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The sign of the app, 20 dp high. Only the shape counts, Android gives it its colour. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:scaleX="0.3766"
+        android:scaleY="0.3766"
+        android:translateX="-8.72"
+        android:translateY="-8.77">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M29.9,42.8A8,8 0 0 1 37.9,34.8V31.4A2.8,2.8 0 0 1 40.7,28.6H43.1A2.8,2.8 0 0 1 45.9,31.4V34.8H56.9V31.4A2.8,2.8 0 0 1 59.7,28.6H62.1A2.8,2.8 0 0 1 64.9,31.4V34.8A8,8 0 0 1 72.9,42.8V49.9A3.5,3.5 0 0 1 69.4,53.4H54.2A2.5,2.5 0 0 0 51.7,55.9V71.3A3.5,3.5 0 0 1 48.2,74.8H37.9A8,8 0 0 1 29.9,66.8Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M59.08,61.65A5.2,5.2 0 0 1 65.38,57.87L76.25,60.58A5.2,5.2 0 0 1 80.03,66.88L77.32,77.75A5.2,5.2 0 0 1 71.02,81.53L60.15,78.82A5.2,5.2 0 0 1 56.37,72.52Z" />
+    </group>
+</vector>

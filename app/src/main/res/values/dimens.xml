@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="side">16dp</dimen>
+    <dimen name="text_side">20dp</dimen>
+
+    <!-- A block, and the day to the left of it. -->
+    <dimen name="block_corner">18dp</dimen>
+    <dimen name="block_inner_corner">5dp</dimen>
+    <dimen name="block_gap">2dp</dimen>
+    <dimen name="block_stroke">1.5dp</dimen>
+    <dimen name="day_gap">14dp</dimen>
+    <dimen name="day_width">44dp</dimen>
+    <dimen name="heading_gap">8dp</dimen>
+
+    <dimen name="touch">48dp</dimen>
+    <dimen name="button_height">56dp</dimen>
+</resources>

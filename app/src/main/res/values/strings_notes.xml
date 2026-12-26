@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The place "Catatan", and one note. -->
+<resources>
+    <string name="notes_search">Cari di semua catatan</string>
+    <string name="notes_search_clear">Kosongkan pencarian</string>
+    <string name="notes_not_found">Tidak ada catatan dengan kata itu.</string>
+    <!-- Only spoken. -->
+    <plurals name="notes_found">
+        <item quantity="other">%1$d catatan ditemukan</item>
+    </plurals>
+    <string name="notes_none_note">Tulis di kelas, nanti bisa dicari di sini.</string>
+
+    <!-- In the first line of a note that is still empty. -->
+    <string name="note_title">Judul</string>
+    <!-- What a screen reader says that a tap on the name of the course does. -->
+    <string name="note_change_course">Ganti mata kuliah</string>
+    <string name="note_find">Cari jadwal di catatan ini</string>
+    <string name="note_delete">Hapus catatan</string>
+    <string name="note_gone">Catatan ini sudah dihapus.</string>
+    <string name="note_too_long">Catatan ini sudah penuh. Lanjutkan di catatan baru.</string>
+
+    <!-- On a phone without free space, for whoever goes back. -->
+    <string name="note_leave_title">Buang yang belum tersimpan?</string>
+    <string name="note_leave_text">Ruang penyimpanan ponselmu penuh, jadi tulisan terakhirmu belum tersimpan.</string>
+    <string name="note_leave_stay">Lanjut menulis</string>
+    <string name="note_leave_discard">Buang</string>
+</resources>

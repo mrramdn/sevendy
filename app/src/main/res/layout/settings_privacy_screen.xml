@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/privacy_screen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <io.github.mrramdn.sevendy.ui.TopBar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/settings_privacy" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="24dp">
+
+            <TextView
+                style="@style/Widget.Settings.Paragraph"
+                android:text="@string/privacy_intro" />
+
+            <TextView
+                style="@style/Widget.Settings.Heading"
+                android:text="@string/privacy_phone_title" />
+
+            <TextView
+                style="@style/Widget.Settings.Paragraph"
+                android:text="@string/privacy_phone" />
+
+            <TextView
+                style="@style/Widget.Settings.Paragraph"
+                android:text="@string/privacy_copied" />
+
+            <TextView
+                style="@style/Widget.Settings.Heading"
+                android:text="@string/privacy_sent_title" />
+
+            <TextView
+                style="@style/Widget.Settings.Paragraph"
+                android:text="@string/privacy_sent" />
+
+            <TextView
+                style="@style/Widget.Settings.Paragraph"
+                android:text="@string/privacy_names" />
+
+            <TextView
+                style="@style/Widget.Settings.Paragraph"
+                android:text="@string/privacy_stop" />
+
+            <TextView
+                style="@style/Widget.Settings.Heading"
+                android:text="@string/privacy_server_title" />
+
+            <TextView
+                style="@style/Widget.Settings.Paragraph"
+                android:text="@string/privacy_server" />
+
+            <TextView
+                style="@style/Widget.Settings.Paragraph"
+                android:text="@string/privacy_log" />
+
+            <TextView
+                style="@style/Widget.Settings.Heading"
+                android:text="@string/privacy_anthropic_title" />
+
+            <TextView
+                style="@style/Widget.Settings.Paragraph"
+                android:text="@string/privacy_anthropic" />
+
+            <TextView
+                style="@style/Widget.Settings.Heading"
+                android:text="@string/privacy_location_title" />
+
+            <TextView
+                style="@style/Widget.Settings.Paragraph"
+                android:text="@string/privacy_location" />
+
+            <TextView
+                style="@style/Widget.Settings.Paragraph"
+                android:text="@string/privacy_places" />
+
+            <TextView
+                style="@style/Widget.Settings.Heading"
+                android:text="@string/privacy_backup_title" />
+
+            <TextView
+                style="@style/Widget.Settings.Paragraph"
+                android:text="@string/privacy_backup" />
+
+            <TextView
+                style="@style/Widget.Settings.Heading"
+                android:text="@string/privacy_delete_title" />
+
+            <TextView
+                style="@style/Widget.Settings.Paragraph"
+                android:text="@string/privacy_delete" />
+
+            <TextView
+                style="@style/Widget.Settings.Heading"
+                android:text="@string/privacy_contact_title" />
+
+            <TextView
+                style="@style/Widget.Settings.Paragraph"
+                android:text="@string/privacy_contact" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

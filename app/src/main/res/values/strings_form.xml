@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_save_classes">Simpan %1$d kelas</string>
+    <string name="form_save_entries">Simpan %1$d jadwal</string>
+    <string name="form_save_and_more">Simpan, lalu tambah lagi</string>
+
+    <string name="form_message">Isi pesannya</string>
+    <string name="form_message_less">Tampilkan sebagian</string>
+    <string name="form_agenda">Kalau kelasnya pindah atau batal, ketuk kelasnya di jadwal, lalu Ubah atau Tandai batal.</string>
+
+    <string name="form_kind">Jenis</string>
+    <string name="form_kind_event">Acara</string>
+    <string name="form_kind_class">Kelas</string>
+    <string name="form_kind_exam">Ujian</string>
+    <string name="form_kind_deadline">Tugas</string>
+
+    <!-- One session of a class, or all of them from that day on. -->
+    <string name="form_other_classes">Kelas %1$s yang lain tidak berubah.</string>
+    <string name="form_other_days">Jadwal %1$s yang lain tidak berubah.</string>
+    <string name="form_counts_from">Berlaku mulai %1$s.</string>
+
+    <string name="form_title">Judul</string>
+    <string name="form_course">Mata kuliah</string>
+    <string name="form_date">Tanggal</string>
+    <string name="form_weekly">Setiap minggu</string>
+    <string name="form_until">Sampai %1$s</string>
+    <string name="form_weekdays">Hari, boleh lebih dari satu</string>
+    <string name="form_weekday">Hari</string>
+    <string name="form_start">Mulai</string>
+    <string name="form_end">Selesai</string>
+    <string name="form_deadline">Jam batas</string>
+    <string name="priority">Prioritas</string>
+    <!-- "Pengingat: Kamis 19.00 dan Jumat 19.59" -->
+    <string name="form_reminders">Pengingat: %1$s</string>
+    <string name="form_place">Tempat</string>
+    <string name="form_color">Warna</string>
+    <string name="form_color_automatic">Warna, dipilih otomatis</string>
+    <string name="form_bring">Bawa</string>
+    <string name="form_link">Tautan</string>
+    <string name="form_note">Keterangan</string>
+    <string name="form_more">Tambah barang bawaan, tautan, atau keterangan</string>
+
+    <!-- In a field that is still empty. -->
+    <string name="form_optional">Tidak wajib</string>
+    <string name="form_commas">Pisahkan dengan koma</string>
+    <string name="form_example_event">Misalnya Rapat himpunan</string>
+    <string name="form_example_weekly">Misalnya Latihan futsal</string>
+    <string name="form_example_course">Misalnya Basis Data</string>
+    <string name="form_example_class">Misalnya Kelas pengganti</string>
+    <string name="form_example_exam">Misalnya UTS Statistika</string>
+    <string name="form_example_deadline">Misalnya Laporan praktikum</string>
+
+    <!-- The order is that of the colours in colors.xml. -->
+    <string-array name="form_colors">
+        <item>Biru</item>
+        <item>Oranye</item>
+        <item>Hijau</item>
+        <item>Merah muda</item>
+        <item>Ungu</item>
+        <item>Toska</item>
+        <item>Merah</item>
+        <item>Kuning</item>
+    </string-array>
+
+    <string name="form_pick_date">Tanggal</string>
+    <string name="form_pick_start">Jam mulai</string>
+    <string name="form_pick_end">Jam selesai</string>
+    <string name="form_pick_deadline">Jam batas</string>
+    <!-- For a screen reader: "Kosongkan Selesai". -->
+    <string name="form_clear">Kosongkan %1$s</string>
+
+    <string name="form_ends_next_day">Selesai keesokan harinya.</string>
+    <string name="form_is_over">Waktunya sudah lewat.</string>
+    <string name="form_clash">Bentrok dengan %1$s, %2$s.</string>
+    <!-- When nobody knows until when the first of the two takes. -->
+    <string name="form_clash_unsure">Mungkin bentrok dengan %1$s, %2$s.</string>
+
+    <string name="form_no_title">Isi judulnya</string>
+    <string name="form_no_course">Isi mata kuliahnya</string>
+    <string name="form_no_date">Pilih tanggalnya</string>
+    <string name="form_no_weekday">Pilih harinya</string>
+    <string name="form_no_start">Pilih jam mulainya</string>
+    <string name="form_not_a_link">Tautannya belum benar</string>
+
+    <string name="form_leave_title">Buang isian ini?</string>
+    <string name="form_leave_stay">Lanjut mengisi</string>
+    <string name="form_leave_discard">Buang</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/tray"
+    android:orientation="vertical"
+    android:paddingTop="14dp"
+    android:paddingBottom="14dp">
+
+    <TextView
+        android:id="@+id/details_message_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="4dp"
+        android:textAppearance="@style/Text.Sevendy.Small.Strong"
+        android:textColor="?android:attr/textColorSecondary"
+        tools:text="Dari pesan, 7 Januari" />
+
+    <!-- It has 3 dp of its own at the sides, for the marks. -->
+    <io.github.mrramdn.sevendy.ui.MessageView
+        android:id="@+id/details_message_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="13dp"
+        android:layout_marginEnd="13dp"
+        android:textAppearance="@style/Text.Sevendy.Message"
+        tools:text="Kelas Basis Data hari Senin ini pindah ke Jumat jam 13.00" />
+</LinearLayout>

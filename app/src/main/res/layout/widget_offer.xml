@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One widget: how it looks, what it is called, and the button that puts it on the home screen. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/block_gap"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- The widget itself, only to look at. What it says stands in the app as well. WidgetActivity gives it the size. -->
+    <FrameLayout
+        android:id="@+id/widget_offer_picture"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:importantForAccessibility="noHideDescendants" />
+
+    <io.github.mrramdn.sevendy.ui.SideBySide
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:gravity="center_vertical">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/widget_offer_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/Text.Sevendy.Name"
+                tools:text="@string/widget_next" />
+
+            <TextView
+                android:id="@+id/widget_offer_note"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:accessibilityLiveRegion="polite"
+                android:textAppearance="@style/Text.Sevendy.Quiet"
+                tools:text="@string/widget_next_note" />
+        </LinearLayout>
+
+        <!-- One shade darker than usual, because it lies on the tray itself. -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/widget_offer_button"
+            style="@style/Widget.Sevendy.Button.Quiet"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minWidth="96dp"
+            android:text="@string/widget_place"
+            app:backgroundTint="@color/line" />
+    </io.github.mrramdn.sevendy.ui.SideBySide>
+
+    <!-- Only on a Xiaomi, when nothing came after a tap on the button. -->
+    <LinearLayout
+        android:id="@+id/widget_offer_blocked"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:accessibilityLiveRegion="polite"
+            android:text="@string/widget_xiaomi"
+            android:textAppearance="@style/Text.Sevendy" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/widget_offer_settings"
+            style="@style/Widget.Sevendy.Button.Text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="-12dp"
+            android:layout_marginBottom="-8dp"
+            android:text="@string/settings_open_phone" />
+    </LinearLayout>
+</LinearLayout>

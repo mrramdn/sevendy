@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/text_side"
+            android:paddingEnd="4dp">
+
+            <!-- A live region, because the second step takes the place of the first one. -->
+            <TextView
+                android:id="@+id/campus_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:accessibilityHeading="true"
+                android:accessibilityLiveRegion="polite"
+                android:breakStrategy="balanced"
+                android:textAppearance="@style/Text.Sevendy.Title"
+                tools:text="@string/campus_title" />
+
+            <ImageButton
+                android:id="@+id/campus_close"
+                style="@style/Widget.Sevendy.Icon"
+                android:contentDescription="@string/close"
+                android:src="@drawable/ic_close" />
+        </LinearLayout>
+
+        <!-- The first step: where it is. -->
+        <LinearLayout
+            android:id="@+id/campus_find"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:divider="@drawable/gap_8"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/side"
+            android:paddingTop="4dp"
+            android:paddingEnd="@dimen/side"
+            android:showDividers="middle">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"
+                android:paddingBottom="8dp"
+                android:text="@string/campus_text"
+                android:textAppearance="@style/Text.Sevendy.Quiet" />
+
+            <io.github.mrramdn.sevendy.ui.SideBySide
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/campus_field"
+                    style="@style/Widget.Sevendy.Field.Form"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="@string/campus_words"
+                    app:placeholderText="@string/campus_words_example">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/campus_words"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:imeOptions="actionSearch"
+                        android:importantForAutofill="no"
+                        android:inputType="textCapWords" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/campus_search"
+                    style="@style/Widget.Sevendy.Button.Quiet"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:minWidth="80dp"
+                    android:text="@string/campus_search" />
+            </io.github.mrramdn.sevendy.ui.SideBySide>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/campus_here"
+                style="@style/Widget.Sevendy.Button.Text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/campus_here" />
+
+            <TextView
+                android:id="@+id/campus_looking"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:accessibilityLiveRegion="polite"
+                android:padding="4dp"
+                android:text="@string/campus_looking"
+                android:textAppearance="@style/Text.Sevendy.Strong"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/campus_problem"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:accessibilityLiveRegion="polite"
+                android:padding="4dp"
+                android:textAppearance="@style/Text.Sevendy"
+                android:visibility="gone"
+                tools:text="@string/campus_not_found" />
+
+            <LinearLayout
+                android:id="@+id/campus_places"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:accessibilityLiveRegion="polite"
+                android:divider="@drawable/gap_8"
+                android:orientation="vertical"
+                android:paddingTop="8dp"
+                android:showDividers="middle" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/campus_use"
+                style="@style/Widget.Sevendy.Button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/campus_use"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- The second step: the permission to look while the app is closed. -->
+        <LinearLayout
+            android:id="@+id/campus_allow"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:divider="@drawable/gap_8"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/side"
+            android:paddingTop="4dp"
+            android:paddingEnd="@dimen/side"
+            android:showDividers="middle"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"
+                android:text="@string/campus_allow_text"
+                android:textAppearance="@style/Text.Sevendy" />
+
+            <TextView
+                android:id="@+id/campus_allow_how"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"
+                android:paddingBottom="12dp"
+                android:textAppearance="@style/Text.Sevendy.Strong"
+                tools:text="@string/campus_allow_in_settings" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/campus_allow_button"
+                style="@style/Widget.Sevendy.Button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="@string/campus_open_settings" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/campus_later"
+                style="@style/Widget.Sevendy.Button.Quiet"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/campus_later" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/campus_off"
+                style="@style/Widget.Sevendy.Button.Text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/campus_off" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
