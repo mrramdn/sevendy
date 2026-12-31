@@ -92,7 +92,7 @@ class DetailsSheetTest {
 
     private fun MainActivity.waitUntilClosed() = waitUntil("the sheet is closed") { sheet() == null }
 
-    /** Moved from Monday to Friday by a message, as in the drawing. */
+    /** Moved from Monday to Friday by a message. */
     private fun moveClass(): Event {
         val session = find("Basis Data", 11)
         change(
@@ -119,7 +119,7 @@ class DetailsSheetTest {
 
     @Test
     fun `an exam from a message`() {
-        app.choices.campus = Campus("Kampus Viktor", -6.3461, 106.6917)
+        app.choices.campus = Campus("Binus Anggrek", -6.2018, 106.7816)
         Pictures.save(open(find("Ujian praktikum Jarkom")), "details-exam-light")
     }
 

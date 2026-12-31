@@ -20,7 +20,7 @@ import org.robolectric.annotation.GraphicsMode
 
 private const val CAPTION = "Jangan lupa, KTM wajib dibawa"
 
-/** Draws every state of the sheet, to compare with the drawings. */
+/** Draws every state of the sheet, to look at them after a change. */
 @RunWith(RobolectricTestRunner::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 @Config(sdk = [35], qualifiers = "in-rID-w390dp-h848dp-xhdpi")

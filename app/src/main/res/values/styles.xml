@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <!-- Text. The three files in res/font are three weights of the same font. -->
+    <!-- Text. The three XML files in res/font are three weights of the one font next to them. -->
 
     <style name="Text.Sevendy" parent="TextAppearance.AppCompat">
         <item name="android:fontFamily">@font/regular</item>

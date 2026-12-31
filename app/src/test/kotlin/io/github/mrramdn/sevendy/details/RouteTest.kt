@@ -10,14 +10,14 @@ import org.junit.Test
 
 class RouteTest {
 
-    private val campus = Campus("Kampus Viktor", latitude = -6.3461, longitude = 106.6917)
+    private val campus = Campus("Binus Anggrek", latitude = -6.2018, longitude = 106.7816)
 
     private fun event(kind: Kind, place: String, link: String = "") =
         Event(title = "A", kind = kind, date = LocalDate.of(2027, 1, 4), place = place, link = link)
 
     @Test
     fun `a class and an exam are on the campus`() {
-        val route = Route("Kampus Viktor", "geo:-6.346100,106.691700?q=-6.346100,106.691700(Kampus%20Viktor)")
+        val route = Route("Binus Anggrek", "geo:-6.201800,106.781600?q=-6.201800,106.781600(Binus%20Anggrek)")
 
         assertEquals(route, routeTo(event(Kind.CLASS, "Ruang 305"), campus))
         assertEquals(route, routeTo(event(Kind.EXAM, ""), campus))

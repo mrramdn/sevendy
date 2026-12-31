@@ -32,7 +32,7 @@ class SheetFormTest {
     private fun MessageSheet.always(): WeeklyClass = (rows.single() as Row.ClassChanged).after
     private fun MessageSheet.newClass(): WeeklyClass = (rows.single() as Row.NewClass).new
 
-    /** What the switch "Berulang tiap minggu" in the form does. */
+    /** What the switch "Setiap minggu" in the form does. */
     private fun EventForm.everyWeek(): EventForm =
         copy(isWeekly = true, weekdays = weekdays.ifEmpty { setOfNotNull(date?.dayOfWeek) })
 
