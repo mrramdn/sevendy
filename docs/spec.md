@@ -686,9 +686,9 @@ so `id` and `first_day` together are the key.
 
 ### 4.3 Preferences
 
-- `choices`: whether to remind of weekly classes, the "Biarkan mati" from 6.1, the
-  name and position of the campus, and what the user has found once: the page of a course, its squares, the page
-  "Widget". The hint for each of them goes then.
+- `choices`: whether to remind of weekly classes, the "Biarkan mati" from 6.1, the name and position of the campus, and
+  what the user has found once: the page of a course, its squares, the page "Widget". The hint for each of them goes
+  then.
 - `consent`: on which day the user allowed reading, and for which text. When that text changes, the app asks again.
 - `install`: a random number for this installation, for the limits of the server. It says nothing about the user.
 - `reminders`: up to when each kind of reminder was shown.
@@ -786,7 +786,7 @@ The shape of the answer stands in three places, and a change in one needs the ot
 | File | Its part |
 |---|---|
 | `server/prompt.go` | What Claude is told, and the JSON schema that its answer has to fit |
-| `server/reply.go` | The same fields in Go, and `clean`, which repairs or empties values that make no sense |
+| `server/reply.go` | The same fields in Go. `clean` in `server/reader.go` repairs or empties values that make no sense |
 | `core/.../Wire.kt` | The same fields in Kotlin, as the phone reads them |
 
 A name that differs is dropped without an error, and the phone never sees that field. A word that the phone does not
@@ -844,8 +844,7 @@ The `message` is for whoever builds on the server, the app never shows it.
 
 The app goes by the code in the body. Without one, when a proxy answers in place of the server, it goes by the status:
 413 is too long, 429, 502 and 503 are busy, and 504 is too slow. Cloudflare has numbers of its own: 524 means that the
-server took too long, and 520 to 523 that it cannot be reached. Anything else is "Sevendy
-gagal membacanya".
+server took too long, and 520 to 523 that it cannot be reached. Anything else is "Sevendy gagal membacanya".
 
 The server itself never answers 502 or 504. Cloudflare puts a page of its own in the place of both, and the code and the
 request id would be lost.
@@ -896,7 +895,7 @@ when the phone hung up in the meantime. After a timeout there is only the first 
     claude id=3F9A2C status=401 type=authentication_error code=
 
 The message, the `install_id` and the address of the sender are never in it. The text of an error from Claude is left
-out as well, because it can repeat a part of the message. The app calls itself "Sevendy/1.1.2", with its version, and
+out as well, because it can repeat a part of the message. The app calls itself "Sevendy/" followed by its version, and
 does not send the model of the phone, which Android would put there. The privacy policy in the app says what is sent,
 stored and logged, so change it together with any of this.
 
