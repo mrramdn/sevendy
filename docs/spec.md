@@ -191,7 +191,7 @@ everything that agrees:
 | Name | 4 when every word of the message is found, 2 when some are. With another name the entry is out. A message that names no course is decided by the rest |
 | Kind | 2 when it is the same, -1 when it is another one, 0 when one of them is an ordinary event |
 | Words such as "kuis", "UTS", "laporan" | 1 when they agree, -1 when they do not |
-| The old day | 3 when it fits, -3 when it does not |
+| The old day | 3 when it fits the day of the entry or one that it was moved from, -3 when it does not |
 | The old hour | 1 when it is the same, -1 when it is not |
 | Over before the day of the message | -2 |
 
@@ -202,7 +202,7 @@ mana yang pindah?" or "Yang mana yang batal?" and lists them. "Bukan salah satun
 entry that is meant may not be in the schedule at all.
 
 - Names may be shortened: "jarkom" is "Jaringan Komputer", "mobprog" is "Mobile Programming", "pemweb" is "Pemrograman
-  Web". Words shorter than three letters have to be the same.
+  Web", and "PM" is "Pemrograman Mobile". For a name of one word, one or two letters are not enough.
 - "Lab Jarkom" and "Kelas praktikum Jarkom" are the practical of that course, "LEC Jarkom" and "Kelas Jarkom" are its
   lecture.
 - "Basis Data" is not "Basis Data Lanjut", and "Tugas 2" is not "Tugas 1". Such an entry is offered but never taken
@@ -563,8 +563,8 @@ calendar and the clock of Material would follow the phone otherwise.
 - Attached to it the rest of that day. When the next entry is tomorrow, that is the rest of tomorrow.
 - "Perlu diingat": everything that is not as every week, and the deadlines, for the first seven days. When those are
   fewer than three, the ones after that fill it up to three. What is further away stands behind one row "Selanjutnya"
-  that names the first two with their dates and opens in place. A deadline that nobody ticked off stays here for seven
-  days after its hour.
+  that names the first two with their dates and opens in place. When only one would stand behind that row, it is shown
+  instead. A deadline that nobody ticked off stays here for seven days after its hour.
 - "Sudah lewat hari ini": what was held today.
 - "Mata kuliah": every course with its classes (3.17), one square for each. The sentence above them says so, and that a
   missed one is marked on the page of the course. It goes when such a page was opened once with a class on it that can
@@ -1123,7 +1123,7 @@ service for addresses of the phone, so there is no key for a map in the app and 
   sheet says which words to pick there.
 - Sevendy only asks for the rough location. For "more than 3 km" that is enough.
 - The distance is a straight line. The phone is looked for once, an hour before a class. A position younger than 30
-  minutes is used as it is, for "Pakai lokasi sekarang" one younger than 10 minutes. When none comes in a few seconds,
+  minutes is used as it is, for "Pakai lokasi sekarang" one younger than 10 minutes. When none comes in 7 seconds,
   there is no early reminder, and the one 15 minutes before comes as always.
 
 ### 6.8 The widgets
@@ -1145,9 +1145,9 @@ service for addresses of the phone, so there is no key for a map in the app and 
   than the course, because the rows are in its order and the course has its colour. When another row has the same title
   it is the other way round, or nobody could tell which of the two to tick off. A narrow one only has room for the day.
 - No widget says a year.
-- A tap on a check in "Tugas" marks the task as done without opening Sevendy. It stays there for a minute in grey, and a
-  second tap takes that back. Each tap says which of the two it wants, so a quick double tap does nothing twice. When
-  it cannot be saved, the row stays as it was.
+- A tap on a check in "Tugas" marks the task as done without opening Sevendy. It stays there in grey until the widgets
+  are drawn again after a minute, and a second tap takes that back. Each tap says which of the two it wants, so a quick
+  double tap does nothing twice. When it cannot be saved, the row stays as it was.
 - A tap on a row opens that entry. A tap beside the rows opens Sevendy, in "Tugas" that place.
 - None of them says "besok" or counts days, because it can still be on the screen when that day has come.
 - They are drawn again after each write, at every alarm, when something in them is over, at midnight, every half hour,
@@ -1357,5 +1357,4 @@ colours, which version 1.1.1 puts right (6.8). Still open are the location and i
 phones of other makers.
 
 The tests use answers that somebody wrote, so they say nothing about how well Claude reads. That was tried by hand on
-the same day, with a real key: 83 made-up messages, 14 timetables and 6 pictures. Messages from a real group are still
-to come.
+the same day, with a real key: 83 sample messages, 14 timetables and 6 pictures.
